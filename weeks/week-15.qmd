@@ -1,5 +1,5 @@
 ---
-title: "Week 15"
+title: "Week 15 and 16"
 subtitle: "Final Project Submission & Course Reflection"
 editor: visual
 ---
@@ -24,7 +24,7 @@ Final project preparation and submission guidance.
 
 # Lab - Final Project Submission
 
-Final project deliverables are due on Tuesday, December 1.
+Final project deliverables are due on Monday December 7.
 
 # Discussion - Course Wrap-up & Reflection
 
