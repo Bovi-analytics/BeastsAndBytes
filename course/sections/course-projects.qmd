@@ -45,3 +45,9 @@ Working in teams, students will collaborate with farmers and stakeholders to ide
 5.  Implementation Plan: Develop a plan for implementing the proposed solution in an appropriate agricultural setting.
 
 6.  Presentation and Report: Present the methodology, findings, limitations, and proposed solution and submit the required project documentation.
+
+## Course Website
+
+All lecture notes, assignment instructions, project information, the up-to-date schedule, and other course materials will be available on the course [website](https://bovi-analytics.github.io/BeastsAndBytes).
+
+Because this is a challenge-based course under continuous development, the course outline and schedule may change during the semester. Changes will be documented on the course website and communicated through course canvas announcements.

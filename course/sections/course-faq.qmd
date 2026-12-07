@@ -21,14 +21,9 @@ You will receive a free student Tableau license through the [Tableau for Teachin
 If you do not receive your license, check spam and contact the instructor.
 
 # What are the expectations around AI tools like ChatGPT?
-CALS guidelines encourage instructors to define clear expectations around AI use (referenced in Practical AI Resources for your Courses).
-In this course:
+Unless an assignment states otherwise, you may use generative AI tools as learning and development aids. You remain responsible for your work and must be able to understand and explain it.
 
-* AI may be used to support idea generation, debugging, and improving clarity of writing.
-* AI may NOT be used to generate full assignments, analyses, or dashboard interpretations.
-* Any AI use must be disclosed in your submission.
-
-A detailed AI policy is posted in the syllabus.
+See the AI sections of the [course policies](course-policies.qmd).
 
 # Will we use real dairy farm data? Is it confidential?
 Yes, we will work with anonymized agricultural datasets. Data confidentiality rules will be explained in class — typically aligned with research ethics guidelines and institutional standards.
@@ -51,8 +46,6 @@ You are encouraged to:
 
 # How will my work be evaluated?
 
-Assessment typically includes:
-
-* Weekly or bi‑weekly coding assignments
-* Coding exam at the end of the semester
-* Final data‑driven project
+* 20%: Individual assignments
+* 30%: Mini individual project and poster presentation
+* 50%: Final group project

@@ -1,8 +1,20 @@
+::: {.content-visible when-format="html"}
+
 # Course description
 
 ## Description and aims
 
-This course offers an an undergraduate (sophomore, junior, senior) and graduate level experience in challenge-based learning, where students tackle data-driven problems within the agricultural sector. If you have never heard about it, check out this [Solar Car Challenge](https://www.solarcarchallenge.org/challenge/) that you might recognize. Working in collaborative teams, students will engage directly with farmers and agricultural stakeholders to understand real-world challenges and develop innovative, data-driven solutions.
+:::
+
+::: {.content-visible when-format="pdf"}
+
+# Course Information
+
+## Course description and aims
+
+:::
+
+This course offers an an undergraduate (sophomore, junior, senior) and graduate level experience in challenge-based learning, where students tackle data-driven problems within the agricultural sector. [If you have never heard about it, check out this [Solar Car Challenge](https://www.solarcarchallenge.org/challenge/) that you might recognize. ]{.content-visible when-format="html"}Working in collaborative teams, students will engage directly with farmers and agricultural stakeholders to understand real-world challenges and develop innovative, data-driven solutions.
 
 Throughout the course, students will learn to utilize a range of digital tools essential for modern data science. Key topics include data governance, data privacy, data collection, data storage, data processing, data visualization, data modeling, machine learning, artificial intelligence, and communicating data-driven results.
 
@@ -29,3 +41,9 @@ A statistical course such as one of the following is not required but strongly a
 Prior knowledge of Python is helpful but not required (you will learn vibe coding).
 
 If in doubt about prerequisites, contact [miel.hostens\@cornell.edu](mailto:miel.hostens@cornell.edu)
+
+::: {.content-visible when-format="html"}
+
+More course information: [Course format, lectures and labs](/course/sections/course-format.qmd) · [Course projects](/course/sections/course-projects.qmd) · [Daily schedule](/course/sections/course-schedule.qmd)
+
+:::
