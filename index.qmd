@@ -24,5 +24,6 @@ Note that this schedule will be updated as the course progresses, with all chang
 | 12 | 11/9 | Team project | 🖥️ |  |  |
 | 13 | 11/16 | Team project | 🖥️ |  |  |
 | 14 | 11/23 | Team project | 🖥️ |  |  |
-| 15 | 11/30 | Project presentation | 🖥️ |  |  |
+| 15 | 11/30 | Team project | 🖥️ |  |  |
+| 16 | 12/07 | Final presentation and project evaluation | 🖥️ |  |  |
 :::
