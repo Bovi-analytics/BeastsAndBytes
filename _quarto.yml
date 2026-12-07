@@ -1,5 +1,6 @@
 project:
   type: website
+  pre-render: course/syllabus-date.ts
 website:
   page-navigation: true
   title: "Beasts & Bytes"
@@ -55,6 +56,8 @@ website:
             text: Useful links
           - href: course/sections/course-faq.qmd
             text: FAQ
+          - href: course/syllabus.pdf
+            text: "Syllabus (PDF)"
       - section: "Computing"
         contents:
           - href: computing-access.qmd

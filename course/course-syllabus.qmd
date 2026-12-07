@@ -1,19 +1,34 @@
 ---
 title: "Data Science Applications in Agriculture"
-subtitle: "ANSC 4040/ ANSC 6040"
-date: today
-image: "./course/images/B&BLogo.png"
+metadata-files:
+  - _syllabus-date.yml
 format:
   pdf:
-    documentclass: report
     toc: false
-    number-sections: false
+    number-sections: true
     colorlinks: true
     papersize: letter
 output-file: syllabus.pdf
-output-dir: syllabus_pdfs
 ---
 
-\newpage
+{{< include sections/_syllabus-header.qmd >}}
 
 {{< include sections/course-team.qmd >}}
+
+{{< include sections/course-description.qmd >}}
+
+{{< include sections/course-objectives.qmd >}}
+
+{{< include sections/course-format.qmd >}}
+
+{{< include sections/course-projects.qmd >}}
+
+{{< include sections/course-assessment-grading.qmd >}}
+
+{{< include sections/course-policies.qmd >}}
+
+{{< include sections/_course-schedule-table.qmd >}}
+
+{{< include sections/_policy-updates.qmd >}}
+
+{{< include sections/course-final-note.qmd >}}

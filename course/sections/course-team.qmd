@@ -1,3 +1,43 @@
+::: {.content-visible when-format="pdf"}
+
+# Course
+
+Data Science Applications in Agriculture
+
+“Beast & Bytes”
+
+ANSC 4040/ ANSC 6040
+
+## Instructor
+
+- Assoc. Prof. Dr. Miel Hostens DVM PhD
+
+- Robert and Anne Everett Endowed Associate Professor
+
+- Office : 273 Morrison Hall, Ithaca, NY 14853
+
+- Email : [miel.hostens\@cornell.edu](mailto:miel.hostens@cornell.edu)
+
+- Office Hours: [Schedule an appointment](https://outlook.office.com/bookwithme/user/81c7a026deb04fc9a3c8251ceeb24e81@cornell.edu?anonymous&ep=signature)
+
+## Teaching Assistants
+
+### Meike van Leerdam
+
+- Office location : B16 Morrison Hall, Ithaca, NY 14853
+
+- Email : [mbv32\@cornell.edu](mailto:mbv32@cornell.edu)
+
+### Sonam Yang
+
+- Office location : B16 Morrison Hall, Ithaca, NY 14853
+
+- Email : [hy625\@cornell.edu](mailto:hy625@cornell.edu)
+
+:::
+
+::: {.content-visible when-format="html"}
+
 ## Instructor
 
 ![](/course/images/team/MielHostens.png){fig-alt="Headshot of Dr. Miel Hostens" style="float:right;padding: 0 0 0 10px;" width="100"}
@@ -26,5 +66,7 @@ Make an appointment with Dr. Hostens through [this link](https://nam12.safelinks
 
 |   | Name | Location |
 |:--:|----|----|
-| ![](/course/images/team/MeikeVanLeerdam.png) | [Meike van Leerdam](https://bovi-analytics.com/researchers/meike-van-leerdam.html) | B29 Morrison Hall |
-| ![](/course/images/team/SonamYang.png) | [Sonam Yang](https://bovi-analytics.com/researchers/sonam-yang.html) | B29 Morrison Hall |
+| ![](/course/images/team/MeikeVanLeerdam.png) | [Meike van Leerdam](https://bovi-analytics.com/researchers/meike-van-leerdam.html) ([email](mailto:mbv32@cornell.edu)) | B16 Morrison Hall |
+| ![](/course/images/team/SonamYang.png) | [Sonam Yang](https://bovi-analytics.com/researchers/sonam-yang.html) ([email](mailto:hy625@cornell.edu)) | B16 Morrison Hall |
+
+:::

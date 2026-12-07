@@ -1,0 +1,70 @@
+## Course Format
+
+This course consists of lectures, hands-on practical sessions, discussions, online programming exercises, individual project work, and collaborative project development.
+
+### General week format
+
+| Time           | Monday  | Tuesday | Wednesday            | Thursday | Friday |
+|----------------|---------|---------|----------------------|----------|--------|
+| 10:10–11:00 am | Lecture |         | Lecture / Discussion |          |        |
+| 1:25–4:25 pm   |         | Lab     |                      |          |        |
+
+## Lectures
+
+Lectures introduce concepts, tools, and techniques used throughout the course. Lectures are intended to be interactive and require active participation.
+
+The instructor's role is to introduce new tools and techniques, but students are expected to actively engage with these tools and apply them to problems.
+
+## Labs
+
+The lab sessions provide hands-on experience with the tools and workflows used throughout the course.
+
+Labs will cover topics including:
+
+- Programming tools and development environments
+
+- Git and GitHub
+
+- Version control and collaboration
+
+- Cloud computing
+
+- APIs
+
+- Python packages
+
+- Machine learning and artificial intelligence tools
+
+- Model serving
+
+- Data science workflows
+
+- Practical data analysis
+
+- Development and documentation of individual projects
+
+- Development of the final group project
+
+Students will use lab sessions to develop their mini individual project and, later in the course, their final group project.
+
+During lab sessions, students will:
+
+- Work with programming tools and development environments.
+
+- Use Git and GitHub for version control and collaboration.
+
+- Work with cloud-based computing environments and APIs.
+
+- Explore relevant packages, models, and model-serving tools.
+
+- Apply data science and machine learning techniques to practical problems.
+
+- Develop and document a mini individual project.
+
+- Prepare and present the results of the mini individual project as a poster.
+
+- Work collaboratively on the final group project.
+
+- Develop, test, document, and submit the final project.
+
+Specific lab activities, exercises, and project deliverables will be introduced and discussed during the course.

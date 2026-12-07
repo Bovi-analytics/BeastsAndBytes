@@ -1,8 +1,20 @@
+::: {.content-visible when-format="html"}
+
 # Learning objectives
+
+:::
+
+::: {.content-visible when-format="pdf"}
+
+## Learning outcomes
+
+By the end of this course, students will be able to:
+
+:::
 
 1.  **Understand the data science landscape** and its applications in agriculture.
 
-2.  **Develop practical coding skills** using Python and modern data science tools.
+2.  **Develop practical (vibe) coding skills** using Python and modern data science tools.
 
 3.  **Apply data science workflows and FAIR principles** to organize, manage, and analyze agricultural data.
 
