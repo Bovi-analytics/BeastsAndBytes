@@ -4,7 +4,7 @@ format:
   revealjs:
     theme: simple
     css: lecture-slides.css
-    logo: azure-assets/cornell-cals.png
+    logo: images/cornell-cals.png
     width: 1280
     height: 720
     margin: 0.06
@@ -12,8 +12,8 @@ format:
     slide-number: true
     transition: none
 resources:
-  - azure-assets/azure-regions.jpg
-  - azure-assets/cornell-cals.png
+  - images/azure-regions.jpg
+  - images/cornell-cals.png
 ---
 
 ## What you’ll learn
@@ -106,37 +106,37 @@ The front end on the user’s device communicates with the back end on Meta’s 
 ## A data centre from above
 
 ::: {.visual}
-![Aerial view of a data centre surrounded by roads and trees.](azure-assets/datacenter-aerial.jpg)
+![Aerial view of a data centre surrounded by roads and trees.](images/datacenter-aerial.jpg)
 :::
 
 ## Data centre perimeter · 1.03 miles
 
 ::: {.visual}
-![The same aerial view with a red outline marking the 1.03-mile perimeter.](azure-assets/datacenter-perimeter.jpg)
+![The same aerial view with a red outline marking the 1.03-mile perimeter.](images/datacenter-perimeter.jpg)
 :::
 
 ## A data centre campus
 
 ::: {.visual}
-![Aerial view of several adjacent data centre buildings.](azure-assets/datacenter-campus.jpg)
+![Aerial view of several adjacent data centre buildings.](images/datacenter-campus.jpg)
 :::
 
 ## Data centre campus · Wider view
 
 ::: {.visual}
-![A wider aerial view showing the campus buildings and surrounding roads.](azure-assets/datacenter-campus-wide.jpg)
+![A wider aerial view showing the campus buildings and surrounding roads.](images/datacenter-campus-wide.jpg)
 :::
 
 ## Campus perimeter · 5.65 miles
 
 ::: {.visual}
-![Aerial campus view with a red outline marking the 5.65-mile perimeter.](azure-assets/campus-perimeter.jpg)
+![Aerial campus view with a red outline marking the 5.65-mile perimeter.](images/campus-perimeter.jpg)
 :::
 
 ## Azure regions · East US and East US 2
 
 <div class="region-map" role="group" aria-label="Aerial map with East US on the upper right and East US 2 on the lower left">
-  <img src="azure-assets/azure-regions.jpg" alt="Aerial view of data centre sites in the East US and East US 2 regions">
+  <img src="images/azure-regions.jpg" alt="Aerial view of data centre sites in the East US and East US 2 regions">
   <span class="map-label east-us">East US</span>
   <span class="map-label east-us-2">East US 2</span>
 </div>
@@ -144,7 +144,7 @@ The front end on the user’s device communicates with the back end on Meta’s 
 ## Data centres in the surrounding region
 
 ::: {.visual}
-![Aerial view zoomed out to show the surrounding region and nearby data centre campuses.](azure-assets/datacenters-regional-view.jpg)
+![Aerial view zoomed out to show the surrounding region and nearby data centre campuses.](images/datacenters-regional-view.jpg)
 :::
 
 ## What’s inside?
@@ -152,11 +152,11 @@ The front end on the user’s device communicates with the back end on Meta’s 
 :::: {.card-grid .two-cards}
 
 ::: {.visual}
-![Rows of server racks in a data centre.](azure-assets/server-racks.jpg)
+![Rows of server racks in a data centre.](images/server-racks.jpg)
 :::
 
 ::: {.visual}
-![Industrial pipes and cooling equipment in a data centre.](azure-assets/cooling-equipment.jpg)
+![Industrial pipes and cooling equipment in a data centre.](images/cooling-equipment.jpg)
 :::
 
 ::::
@@ -263,7 +263,7 @@ The front end on the user’s device communicates with the back end on Meta’s 
 | Second revision · 2 virtual machines | $40 |
 
 ::: {.visual .cost-chart}
-![Azure cost dashboard from the case study with chart annotations at $6.20 and $30.59.](azure-assets/azure-cost-dashboard.png)
+![Azure cost dashboard from the case study with chart annotations at $6.20 and $30.59.](images/azure-cost-dashboard.png)
 :::
 
 Chart annotations from the original case study: **$6.20** and **$30.59**.
