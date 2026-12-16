@@ -40,3 +40,10 @@ Uniquely, students will play an active role in defining the final deliverables f
 ## A Professional Learning Experience
 
 This project is designed to simulate the experience of being a digital agriculture consultant, data scientist, or industry collaborator. Students must manage time, negotiate expectations, communicate effectively, and make evidence‑based decisions. They will encounter ambiguity, data gaps, and unexpected complications—just as professionals do. Students are asked to take responsibility for their own progress and learning and we expect to see weekly commits on GitHub as a sign of progress. By the end of the semester, students will have developed not only technical skills, but also the confidence and competence to engage thoughtfully and responsibly with the agricultural community.
+
+## Examples of previous projects
+
+- **Risk factors for large offspring syndrome in dairy calves.** Students investigated potential risk factors for this rare condition associated with reproductive technologies, which can have substantial consequences for a farm. [See the GitHub repo](https://github.com/Bovi-analytics/beasts-and-bytes-project-2025) 
+- **Decision support for dairy cow culling.** Students used farm records to develop a tool that ranks cows as potential candidates for culling. The ranking helps farm managers identify which cows to review first. (See the GitHub repo)[https://github.com/Bovi-analytics/herdwise-backend]
+- **Cow identification using computer vision.** Students used milking parlor records and camera footage to develop a computer vision pipeline that identifies individual cows from video alone. (See the GitHub repo)[https://github.com/Bovi-analytics/Ansci4040FinalClassProject]
+
