@@ -1,0 +1,269 @@
+---
+title: "Software & Azure"
+format:
+  revealjs:
+    theme: simple
+    css: lecture-slides.css
+    logo: azure-assets/cornell-cals.png
+    width: 1280
+    height: 720
+    margin: 0.06
+    slide-level: 2
+    slide-number: true
+    transition: none
+resources:
+  - azure-assets/azure-regions.jpg
+  - azure-assets/cornell-cals.png
+---
+
+## What you’ll learn
+
+- How do computers work?
+- How is software built?
+- What is Azure?
+- What are the basics of cloud computing?
+- What can you do with the cloud?
+- How do you manage cloud costs?
+
+## Computer basics
+
+:::: {.card-grid .two-cards}
+
+::: {.slide-card}
+### A computer
+
+An operating system manages the computer’s hardware and devices.
+
+- CPU
+- RAM
+- Disk storage
+- Devices such as a monitor and Wi-Fi adapter
+:::
+
+::: {.slide-card}
+### Writing software
+
+- Write high-level instructions that the computer ultimately executes in binary.
+- Reuse existing packages.
+- Track changes with Git.
+- Use AI as a coding aid.
+:::
+
+::::
+
+## Sharing software
+
+- **Share source code** — Each user builds it and sets up the dependencies. Differences between environments can make this fragile.
+- **Share a container** — Package the application together with its dependencies so others can run it in a consistent environment.
+
+## Software design basics
+
+:::: {.architecture}
+
+::: {.slide-card}
+### User devices
+
+Each device runs a front end.
+:::
+
+::: {.architecture-link}
+**HTTPS**  
+API requests and responses
+:::
+
+::: {.slide-card}
+### Server
+
+The back end exposes an API and handles requests from the front ends.
+:::
+
+::::
+
+## Instagram case study · Opening the app
+
+The front end on the user’s device communicates with the back end on Meta’s server through an API.
+
+| Step | Where it happens | What happens |
+|---|---|---|
+| A | User action | App opens |
+| B | Front-end API request | Fetch posts |
+| C | Back-end action | Run the recommendation algorithm |
+| D | Back-end API response | Return post data |
+
+## Instagram case study · Liking a post
+
+The front end on the user’s device communicates with the back end on Meta’s server through an API.
+
+| Step | Where it happens | What happens |
+|---|---|---|
+| A | User action | User likes a post |
+| B | Front-end API request | Register the like |
+| C | Back-end action | Store the like in the database |
+| D | Back-end API response | Return OK |
+
+## Azure & the cloud {.section-divider background-color="#a5172d"}
+
+## A data centre from above
+
+::: {.visual}
+![Aerial view of a data centre surrounded by roads and trees.](azure-assets/datacenter-aerial.jpg)
+:::
+
+## Data centre perimeter · 1.03 miles
+
+::: {.visual}
+![The same aerial view with a red outline marking the 1.03-mile perimeter.](azure-assets/datacenter-perimeter.jpg)
+:::
+
+## A data centre campus
+
+::: {.visual}
+![Aerial view of several adjacent data centre buildings.](azure-assets/datacenter-campus.jpg)
+:::
+
+## Data centre campus · Wider view
+
+::: {.visual}
+![A wider aerial view showing the campus buildings and surrounding roads.](azure-assets/datacenter-campus-wide.jpg)
+:::
+
+## Campus perimeter · 5.65 miles
+
+::: {.visual}
+![Aerial campus view with a red outline marking the 5.65-mile perimeter.](azure-assets/campus-perimeter.jpg)
+:::
+
+## Azure regions · East US and East US 2
+
+<div class="region-map" role="group" aria-label="Aerial map with East US on the upper right and East US 2 on the lower left">
+  <img src="azure-assets/azure-regions.jpg" alt="Aerial view of data centre sites in the East US and East US 2 regions">
+  <span class="map-label east-us">East US</span>
+  <span class="map-label east-us-2">East US 2</span>
+</div>
+
+## Data centres in the surrounding region
+
+::: {.visual}
+![Aerial view zoomed out to show the surrounding region and nearby data centre campuses.](azure-assets/datacenters-regional-view.jpg)
+:::
+
+## What’s inside?
+
+:::: {.card-grid .two-cards}
+
+::: {.visual}
+![Rows of server racks in a data centre.](azure-assets/server-racks.jpg)
+:::
+
+::: {.visual}
+![Industrial pipes and cooling equipment in a data centre.](azure-assets/cooling-equipment.jpg)
+:::
+
+::::
+
+## Why all these computers?
+
+- Scalability
+- Cost efficiency
+- Ease of use
+- Speed of deployment
+
+## Cloud basics · Building and renting
+
+| Build and maintain it yourself | Cloud equivalent |
+|---|---|
+| Build a server | Rent a virtual machine |
+| Develop your own messaging system | Use a service such as Teams or Slack |
+| Build a fully custom platform | Use a platform such as Databricks or GitHub |
+
+## Cloud basics · Service models
+
+| Service model | Examples from the lecture |
+|---|---|
+| Infrastructure as a Service (IaaS) | Virtual machines |
+| Software as a Service (SaaS) | Teams, Slack |
+| Platform as a Service (PaaS) | Databricks, GitHub |
+
+## Azure terminology {.compact}
+
+**Subscription → Resource group → Resources**
+
+:::: {.card-grid .three-cards}
+
+::: {.slide-card}
+### Compute and networking
+
+- Virtual machines
+- Container Apps
+- Network connections
+:::
+
+::: {.slide-card}
+### Storage and databases
+
+- Storage accounts
+- Azure Cosmos DB
+- Azure Database for PostgreSQL flexible servers
+- Azure Cache for Redis
+:::
+
+::: {.slide-card}
+### Analytics and AI
+
+- Azure Databricks
+- AI Search
+- Face APIs
+- Content moderators
+- Language
+- Azure OpenAI
+:::
+
+::::
+
+## Resources for you {.compact}
+
+:::: {.card-grid .three-cards}
+
+::: {.slide-card}
+### Host
+
+- **Container Apps** — Host an API or back end and scale down as needed.
+- **Static Web Apps** — Host a website.
+:::
+
+::: {.slide-card}
+### Automate
+
+- **Functions** — Run code on demand to host an API or respond to events.
+- **Logic Apps** — Respond to events such as file uploads.
+:::
+
+::: {.slide-card}
+### Storage and identity
+
+- **Entra ID** — Manage identities and access.
+:::
+
+::::
+
+[Databricks compute naming conventions](https://bovi-analytics.org/tutorials/databricks-naming-convention-compute.html)
+
+## Cost management
+
+- Cloud costs can be hard to predict.
+- Verify AI-generated estimates against the resources and pricing you plan to use.
+- Set budgets.
+
+## Cost management · Case study {.compact}
+
+| Configuration | Monthly estimate in the case study |
+|---|---:|
+| Initial · 4 virtual machines | $90 |
+| AI revision · 1 virtual machine, 3 Azure Container Apps | $180 |
+| Second revision · 2 virtual machines | $40 |
+
+::: {.visual .cost-chart}
+![Azure cost dashboard from the case study with chart annotations at $6.20 and $30.59.](azure-assets/azure-cost-dashboard.png)
+:::
+
+Chart annotations from the original case study: **$6.20** and **$30.59**.
