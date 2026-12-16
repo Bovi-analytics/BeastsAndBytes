@@ -13,12 +13,12 @@ format:
     slide-number: true
     transition: none
     title-slide-attributes:
-      data-background-image: lecture-assets/cover-art.png
+      data-background-image: images/cover-art.png
       data-background-size: contain
 resources:
-  - lecture-assets/cover-art.png
-  - lecture-assets/dashboard-poster.png
-  - lecture-assets/gems-dashboard.mp4
+  - images/cover-art.png
+  - images/dashboard-poster.png
+  - images/gems-dashboard.mp4
 ---
 
 ## FAIR data principles
@@ -103,7 +103,7 @@ Deliver data ready to use.
 Different ways to share and access data across multiple sources or organizations.
 
 ::: {.visual .with-caption}
-![Three approaches to sharing data across organizations: direct exchange, centralized integration, and federated access.](lecture-assets/data-exchange-approaches.png)
+![Three approaches to sharing data across organizations: direct exchange, centralized integration, and federated access.](images/data-exchange-approaches.png)
 :::
 
 [Noor et al., 2026](https://cornellprod.sharepoint.com/:w:/s/Bovi-Analytics/IQBo8qIBFBLwT6gSxHLULY2UAZviHVdxw3X8FXg36ksGWoI?e=QMyDv2)
@@ -113,13 +113,13 @@ Different ways to share and access data across multiple sources or organizations
 From multiple labs to a unified, standardized data platform for analysis.
 
 ::: {.visual .with-intro}
-![The GEMS pipeline runs from Excel data entry and Teams or SharePoint collaboration through Azure Blob Storage ingestion, Databricks processing and quality checks, and curated outputs.](lecture-assets/gems-pipeline.png)
+![The GEMS pipeline runs from Excel data entry and Teams or SharePoint collaboration through Azure Blob Storage ingestion, Databricks processing and quality checks, and curated outputs.](images/gems-pipeline.png)
 :::
 
 ## Data we collect
 
 ::: {.visual}
-![Study workbook structure showing study identifiers, workbook domains, data groups, and tables for animal information, performance, gas measurements, and feed characteristics.](lecture-assets/study-workbook-structure.png)
+![Study workbook structure showing study identifiers, workbook domains, data groups, and tables for animal information, performance, gas measurements, and feed characteristics.](images/study-workbook-structure.png)
 :::
 
 ## Data we collect · Data entry workbook and DUA
@@ -127,11 +127,11 @@ From multiple labs to a unified, standardized data platform for analysis.
 :::: {.card-grid .workbook-pair}
 
 ::: {.visual}
-![Example data entry worksheet with instructions and fields for experiment records.](lecture-assets/data-entry-workbook.png)
+![Example data entry worksheet with instructions and fields for experiment records.](images/data-entry-workbook.png)
 :::
 
 ::: {.visual}
-![Data use agreement table listing required data variables and contributor commitments.](lecture-assets/contributor-commitments.png)
+![Data use agreement table listing required data variables and contributor commitments.](images/contributor-commitments.png)
 :::
 
 ::::
@@ -139,7 +139,7 @@ From multiple labs to a unified, standardized data platform for analysis.
 ## Data we collect · Data entry workbook
 
 ::: {.visual}
-![Workbook checklist tab showing completion status across categories such as contributor information, animal characteristics, experimental design, and feed components.](lecture-assets/workbook-checklist.png)
+![Workbook checklist tab showing completion status across categories such as contributor information, animal characteristics, experimental design, and feed components.](images/workbook-checklist.png)
 :::
 
 ## Data transformation · Medallion pipeline
@@ -147,11 +147,11 @@ From multiple labs to a unified, standardized data platform for analysis.
 :::: {.card-grid .pipeline-pair}
 
 ::: {.visual}
-![Medallion architecture showing raw Excel and operational tables feeding bronze ingestion, silver validation and quality control, and gold publishing.](lecture-assets/medallion-pipeline.png)
+![Medallion architecture showing raw Excel and operational tables feeding bronze ingestion, silver validation and quality control, and gold publishing.](images/medallion-pipeline.png)
 :::
 
 ::: {.visual .supporting-logo}
-![Databricks](lecture-assets/databricks.png)
+![Databricks](images/databricks.png)
 :::
 
 ::::
@@ -159,30 +159,30 @@ From multiple labs to a unified, standardized data platform for analysis.
 ## Data validation · Operational rule book
 
 ::: {.visual}
-![Operational rule book with source sheets, column names, data types, required fields, and validation rules.](lecture-assets/operational-rulebook.png)
+![Operational rule book with source sheets, column names, data types, required fields, and validation rules.](images/operational-rulebook.png)
 :::
 
 ## Data validation · Unit conversion
 
 ::: {.visual}
-![Unit conversion table showing source fields, canonical and allowed units, and conversion formulas.](lecture-assets/unit-conversion.png)
+![Unit conversion table showing source fields, canonical and allowed units, and conversion formulas.](images/unit-conversion.png)
 :::
 
 ## Data delivery · Data sharing and access
 
 ::: {.visual}
-![Data delivery diagram showing how researchers access Gold data through the Streamlit dashboard, FastAPI, and R or Python exports.](lecture-assets/data-sharing.png)
+![Data delivery diagram showing how researchers access Gold data through the Streamlit dashboard, FastAPI, and R or Python exports.](images/data-sharing.png)
 :::
 
 ## GEMS dashboard demonstration
 
 <div class="slide-video">
   <video controls playsinline preload="metadata"
-         poster="lecture-assets/dashboard-poster.png"
+         poster="images/dashboard-poster.png"
          aria-label="Silent walkthrough of the GEMS dashboard">
-    <source src="lecture-assets/gems-dashboard.mp4" type="video/mp4">
-    <a href="lecture-assets/gems-dashboard.mp4">Open the GEMS dashboard video</a>
+    <source src="images/gems-dashboard.mp4" type="video/mp4">
+    <a href="images/gems-dashboard.mp4">Open the GEMS dashboard video</a>
   </video>
 </div>
 
-[Open the dashboard video](lecture-assets/gems-dashboard.mp4)
+[Open the dashboard video](images/gems-dashboard.mp4)
