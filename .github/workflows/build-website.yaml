@@ -5,6 +5,10 @@ on:
 
 name: BeatsBytes Course Publish
 
+concurrency:
+  group: website-publish
+  cancel-in-progress: false
+
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
