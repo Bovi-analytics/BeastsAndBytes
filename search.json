@@ -32,7 +32,7 @@
     "href": "course/sections/course-team.html",
     "title": "Beasts & Bytes",
     "section": "",
-    "text": "Dr. Miel Hostens (he/his) is the Robert and Anne Everett Endowed Associate Professor of Digital Dairy Management and Data Analytics at College of Agriculture and Life Sciences (Cornell University) focusing on the creation of methodologies using precision dairy farming to monitor sustainable food production systems from a global perspective\n\n\n\nOffice hours\nLocation\n\n\nQuick questions\nSlack & Teams\n\n\nBy appointment\nThursday - Friday 9:00 am - 17:00 pm\nDepartment of Animal Science, 273 Morrison Hall\n\n\nWalk in office hours with Meike\nWednesday 3 - 5 pm\nDepartment of Animal Science, B30 Morrison Hall\nPlease email me when this time does not work for you, so we can make an alternative arrangement.\n\n\n\nMake an appointment with Dr. Hostens through this link.",
+    "text": "Dr. Miel Hostens (he/his) is the Robert and Anne Everett Endowed Associate Professor of Digital Dairy Management and Data Analytics at College of Agriculture and Life Sciences (Cornell University) focusing on the creation of methodologies using precision dairy farming to monitor sustainable food production systems from a global perspective\n\n\n\nOffice hours\nLocation\n\n\nQuick questions\nSlack & Teams\n\n\nBy appointment\nThursday - Friday 9:00 am - 17:00 pm\nDepartment of Animal Science, 273 Morrison Hall\n\n\nWalk in office hours with Meike\nTo be decided\nDepartment of Animal Science, B30 Morrison Hall\nPlease email me when this time does not work for you, so we can make an alternative arrangement.\n\n\n\nMake an appointment with Dr. Hostens through this link.",
     "crumbs": [
       "Course information",
       "Teaching team"
@@ -43,7 +43,7 @@
     "href": "course/sections/course-team.html#instructor-1",
     "title": "Beasts & Bytes",
     "section": "",
-    "text": "Dr. Miel Hostens (he/his) is the Robert and Anne Everett Endowed Associate Professor of Digital Dairy Management and Data Analytics at College of Agriculture and Life Sciences (Cornell University) focusing on the creation of methodologies using precision dairy farming to monitor sustainable food production systems from a global perspective\n\n\n\nOffice hours\nLocation\n\n\nQuick questions\nSlack & Teams\n\n\nBy appointment\nThursday - Friday 9:00 am - 17:00 pm\nDepartment of Animal Science, 273 Morrison Hall\n\n\nWalk in office hours with Meike\nWednesday 3 - 5 pm\nDepartment of Animal Science, B30 Morrison Hall\nPlease email me when this time does not work for you, so we can make an alternative arrangement.\n\n\n\nMake an appointment with Dr. Hostens through this link.",
+    "text": "Dr. Miel Hostens (he/his) is the Robert and Anne Everett Endowed Associate Professor of Digital Dairy Management and Data Analytics at College of Agriculture and Life Sciences (Cornell University) focusing on the creation of methodologies using precision dairy farming to monitor sustainable food production systems from a global perspective\n\n\n\nOffice hours\nLocation\n\n\nQuick questions\nSlack & Teams\n\n\nBy appointment\nThursday - Friday 9:00 am - 17:00 pm\nDepartment of Animal Science, 273 Morrison Hall\n\n\nWalk in office hours with Meike\nTo be decided\nDepartment of Animal Science, B30 Morrison Hall\nPlease email me when this time does not work for you, so we can make an alternative arrangement.\n\n\n\nMake an appointment with Dr. Hostens through this link.",
     "crumbs": [
       "Course information",
       "Teaching team"
@@ -54,7 +54,7 @@
     "href": "course/sections/course-team.html#teaching-assistants-1",
     "title": "Beasts & Bytes",
     "section": "Teaching assistants",
-    "text": "Teaching assistants\n\n\n\n\nName\nLocation\n\n\n\n\n\nMeike van Leerdam (email)\nB16 Morrison Hall\n\n\n\nSonam Yang (email)\nB16 Morrison Hall",
+    "text": "Teaching assistants\n\n\n\n\nName\nLocation\n\n\n\n\n\nMeike van Leerdam (email)\nB30 Morrison Hall\n\n\n\nSonam Yang (email)\nB29 Morrison Hall",
     "crumbs": [
       "Course information",
       "Teaching team"
@@ -406,7 +406,7 @@
     "href": "course/sections/course-support.html#office-hours",
     "title": "Course support",
     "section": "Office hours",
-    "text": "Office hours\nThe entire teaching team is here to support your success in this course, and you are encouraged to ask questions about course content, assignments, or logistics. Many questions are most effectively addressed in person. Office hours are therefore offered on a flexible, appointment-based basis to accommodate teaching schedules. Please reach out in advance to arrange a meeting time. Even if you do not have specific questions, you are welcome to schedule a brief meeting to introduce yourself and say hello. Meike also has a walk in office hour at Wednesday 3-5 pm.",
+    "text": "Office hours\nThe entire teaching team is here to support your success in this course, and you are encouraged to ask questions about course content, assignments, or logistics. Many questions are most effectively addressed in person. Office hours are therefore offered on a flexible, appointment-based basis to accommodate teaching schedules. Please reach out in advance to arrange a meeting time. Even if you do not have specific questions, you are welcome to schedule a brief meeting to introduce yourself and say hello.",
     "crumbs": [
       "Course information",
       "Support"
@@ -483,7 +483,73 @@
     "href": "project-tips-resources.html",
     "title": "Tips & Tricks",
     "section": "",
-    "text": "🚀 1. Think Like a Problem-Solver, Not a Note-Taker\nThis course uses challenge-based learning where you solve real agricultural problems in collaboration with farmers and stakeholders. Early in the semester, create a shared team document to track problem definitions and evolving insights.\n\n\n📅 2. Follow the Weekly Rhythm\nLectures → weekly coding labs → project meetings. Dodona assignments are due every Monday at 24:00. Set reminders and avoid last-minute work.\n\n\n💡 3. Coding: Small Bursts Beat Sprints\nYour individual grade = group project grade × percentage of assignments you complete × coding exam. Submit early, refine often, and test code on small inputs before using real farm datasets.\n\n\n👩‍🌾 4. Prepare for Farmer Meetings Like a Consultant\nBefore meeting farmers, prepare three question types: * Clarifying questions * Data-oriented questions * Impact-oriented questions\n\n\n🧹 5. Data Governance & FAIR Principles Matter\nYour project fails automatically if you ignore FAIR principles. Create a shared checklist covering naming conventions, documentation, and file structure.\n\n\n📊 6. Visualize Before You Model\nGenerate key visuals (missing data, histograms, time series, scatter matrices) before applying algorithms.\n\n\n🤝 7. Take Weekly Project Meetings Seriously\nArrive prepared with one question, one update, and one risk. This dramatically reduces last-minute chaos.\n\n\n🧭 8. Scope Your Project Ruthlessly\nCreate a “Not Doing” list by Week 3 to keep your project realistic and implementable.\n\n\n🎤 9. Present for Stakeholders, Not Teachers\nTranslate technical results into statements like: * “This helps you decide…” * “This reduces risk by…”\n\n\n📝 10. Practice Strong Academic Integrity\nDocument all external assistance, including AI tools, and cite everything properly.",
+    "text": "This course uses challenge-based learning. You’ll work with farmers and other stakeholders to understand a real agricultural problem and develop a practical solution.",
+    "crumbs": [
+      "Project",
+      "Tips + resources"
+    ]
+  },
+  {
+    "objectID": "project-tips-resources.html#set-up-your-project",
+    "href": "project-tips-resources.html#set-up-your-project",
+    "title": "Tips & Tricks",
+    "section": "Set up your project",
+    "text": "Set up your project\nAt the start of every project, create a GitHub repository with these three files:\n\nREADME.md — Explain what the project does, how the repository is organized, and what your timeline looks like.\nLICENSE — Choose a license deliberately. Before selecting a GitHub template, check whether its terms match how your team wants others to use, modify, and share the work.\n.gitignore — List files that should stay out of version control, such as local settings, temporary outputs, and farm data that your team does not have permission to share.\n\nAgree on naming conventions before you start coding. Decide how you’ll name files, folders, functions, variables, and data columns. Record your choices in the README and use them consistently. Renaming things later takes more work once scripts and notebooks depend on them.",
+    "crumbs": [
+      "Project",
+      "Tips + resources"
+    ]
+  },
+  {
+    "objectID": "project-tips-resources.html#build-a-weekly-routine",
+    "href": "project-tips-resources.html#build-a-weekly-routine",
+    "title": "Tips & Tricks",
+    "section": "Build a weekly routine",
+    "text": "Build a weekly routine\nThe weekly rhythm is lectures, coding labs, and project meetings. Homework is due every Monday at 23:30. Set a recurring reminder and leave time to test your work before submitting.\nWork in small steps. Write and test one piece of code at a time, using a small example before running it on a full farm dataset. Submit early when you can and use feedback to improve your next iteration.",
+    "crumbs": [
+      "Project",
+      "Tips + resources"
+    ]
+  },
+  {
+    "objectID": "project-tips-resources.html#work-as-a-team",
+    "href": "project-tips-resources.html#work-as-a-team",
+    "title": "Tips & Tricks",
+    "section": "Work as a team",
+    "text": "Work as a team\nShare progress and questions between meetings. If you’re stuck, tell your teammates what you’re trying to do and what you’ve already tried. Someone else may be working through the same issue, and you can troubleshoot it together. It can also help to highlight things that you did figure out or that you are good at, so people know they can ask you for help with it.\n\n\n\n\n\n\nTipAsk for help early\n\n\n\nDr. Hostens and the TA are happy to help. Reach out when you’re stuck on code, unsure how to interpret the data, or having trouble deciding what to tackle next. A short description of the issue and what you’ve tried gives us a place to start.",
+    "crumbs": [
+      "Project",
+      "Tips + resources"
+    ]
+  },
+  {
+    "objectID": "project-tips-resources.html#prepare-for-farmer-meetings",
+    "href": "project-tips-resources.html#prepare-for-farmer-meetings",
+    "title": "Tips & Tricks",
+    "section": "Prepare for farmer meetings",
+    "text": "Prepare for farmer meetings\nPrepare questions that help you understand the problem, the available data, and the decision your work could inform.\n\nClarifying — How do you handle this problem today?\nData-oriented — What information do you collect, and how is it recorded?\nImpact-oriented — What would make the results useful in your day-to-day work?",
+    "crumbs": [
+      "Project",
+      "Tips + resources"
+    ]
+  },
+  {
+    "objectID": "project-tips-resources.html#document-your-data-and-explore-it-before-modeling",
+    "href": "project-tips-resources.html#document-your-data-and-explore-it-before-modeling",
+    "title": "Tips & Tricks",
+    "section": "Document your data and explore it before modeling",
+    "text": "Document your data and explore it before modeling\nCreate a shared checklist for FAIR principles and data governance. Include file structure, naming conventions, data documentation, and who can access or share the data.\n\n\n\n\n\n\nImportantFAIR principles are a course requirement\n\n\n\nProjects that ignore FAIR principles automatically fail.\n\n\nBefore fitting a model, visualize the data. Use missing-data plots, histograms, time series, and scatterplots to see what’s available and identify patterns or potential data quality issues.",
+    "crumbs": [
+      "Project",
+      "Tips + resources"
+    ]
+  },
+  {
+    "objectID": "project-tips-resources.html#present-as-if-you-talk-to-stakeholders",
+    "href": "project-tips-resources.html#present-as-if-you-talk-to-stakeholders",
+    "title": "Tips & Tricks",
+    "section": "Present as if you talk to stakeholders",
+    "text": "Present as if you talk to stakeholders\nExplain what the results mean for the people who will use them. For example, “This helps you decide which fields to scout first” connects an analysis to a practical decision. Explain any uncertainty that could affect that decision.\nDocument all external assistance, including AI tools, and cite the sources, code, and other materials you use.",
     "crumbs": [
       "Project",
       "Tips + resources"
@@ -501,7 +567,7 @@
     "href": "computing-access.html",
     "title": "Computing access",
     "section": "",
-    "text": "You can choose 2 ways of working with Python.\n\nOnline\nTo access computing resources for this course we will make use of the Google Colab computing services linked to the course drive storage. The link to the Google Drive can be found at Useful links\nMake sure you get familiar with Google Colab by reading and trying to run your first pieces of code in the ‘Welcome To Colaboratory’ notebook. We recommend using Colab as it will be easier to work simultaneously with your group mates on the project.\nThe Dodona exercises can also be done in colab. Make sure to make a folder with your name to store your notebooks within the Google Drive environment. Google offers a free premium version of colab for Cornell students, you can register for this using your Cornell email adress.\n\n\nOffline\nYou can also chose to work in Python on your desktop. This can be done using PyCharm in combination with an Anaconda environment, as configured through Dodona. If you encounter any confusion related to these differences or the environment setup, feel free to reach out to the TA for assistance. Other python interperters like VS code also work.",
+    "text": "You can choose 2 ways of working with Python.\n\nOnline\nTo access computing resources for this course we will make use of the Google Colab computing services linked to the course drive storage. We recommend getting the free education version available for students at US institutions for a year. In order to get this you need to verify your student status with them, so start early with this as it could take a while to get activated. You can register for this using your Cornell email adress.\nMake sure you get familiar with Google Colab by reading and trying to run your first pieces of code in the ‘Welcome To Colaboratory’ notebook. We recommend using Colab as it will be easier to work simultaneously with your group mates on the project.\n\n\nOffline\nYou can also chose to work in Python on your desktop. This can be done using PyCharm or VScode. If you encounter any confusion related to these differences or the environment setup, feel free to reach out to the TA for assistance.",
     "crumbs": [
       "Computing",
       "Access"
@@ -1066,6 +1132,321 @@
     ]
   },
   {
+    "objectID": "slides/software-and-azure.html#what-youll-learn",
+    "href": "slides/software-and-azure.html#what-youll-learn",
+    "title": "Software & Azure",
+    "section": "What you’ll learn",
+    "text": "What you’ll learn\n\nHow do computers work?\nHow is software built?\nWhat is Azure?\nWhat are the basics of cloud computing?\nWhat can you do with the cloud?\nHow do you manage cloud costs?"
+  },
+  {
+    "objectID": "slides/software-and-azure.html#computer-basics",
+    "href": "slides/software-and-azure.html#computer-basics",
+    "title": "Software & Azure",
+    "section": "Computer basics",
+    "text": "Computer basics\n\n\nA computer\nAn operating system manages the computer’s hardware and devices.\n\nCPU\nRAM\nDisk storage\nDevices such as a monitor and Wi-Fi adapter\n\n\n\nWriting software\n\nWrite high-level instructions that the computer ultimately executes in binary.\nReuse existing packages.\nTrack changes with Git.\nUse AI as a coding aid."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#sharing-software",
+    "href": "slides/software-and-azure.html#sharing-software",
+    "title": "Software & Azure",
+    "section": "Sharing software",
+    "text": "Sharing software\n\nShare source code — Each user builds it and sets up the dependencies. Differences between environments can make this fragile.\nShare a container — Package the application together with its dependencies so others can run it in a consistent environment."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#software-design-basics",
+    "href": "slides/software-and-azure.html#software-design-basics",
+    "title": "Software & Azure",
+    "section": "Software design basics",
+    "text": "Software design basics\n\n\nUser devices\nEach device runs a front end.\n\n\nHTTPS\nAPI requests and responses\n\n\nServer\nThe back end exposes an API and handles requests from the front ends."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#instagram-case-study-opening-the-app",
+    "href": "slides/software-and-azure.html#instagram-case-study-opening-the-app",
+    "title": "Software & Azure",
+    "section": "Instagram case study · Opening the app",
+    "text": "Instagram case study · Opening the app\nThe front end on the user’s device communicates with the back end on Meta’s server through an API.\n\n\n\nStep\nWhere it happens\nWhat happens\n\n\n\n\nA\nUser action\nApp opens\n\n\nB\nFront-end API request\nFetch posts\n\n\nC\nBack-end action\nRun the recommendation algorithm\n\n\nD\nBack-end API response\nReturn post data"
+  },
+  {
+    "objectID": "slides/software-and-azure.html#instagram-case-study-liking-a-post",
+    "href": "slides/software-and-azure.html#instagram-case-study-liking-a-post",
+    "title": "Software & Azure",
+    "section": "Instagram case study · Liking a post",
+    "text": "Instagram case study · Liking a post\nThe front end on the user’s device communicates with the back end on Meta’s server through an API.\n\n\n\nStep\nWhere it happens\nWhat happens\n\n\n\n\nA\nUser action\nUser likes a post\n\n\nB\nFront-end API request\nRegister the like\n\n\nC\nBack-end action\nStore the like in the database\n\n\nD\nBack-end API response\nReturn OK"
+  },
+  {
+    "objectID": "slides/software-and-azure.html#azure-the-cloud",
+    "href": "slides/software-and-azure.html#azure-the-cloud",
+    "title": "Software & Azure",
+    "section": "Azure & the cloud",
+    "text": "Azure & the cloud"
+  },
+  {
+    "objectID": "slides/software-and-azure.html#a-data-centre-from-above",
+    "href": "slides/software-and-azure.html#a-data-centre-from-above",
+    "title": "Software & Azure",
+    "section": "A data centre from above",
+    "text": "A data centre from above\n\n\n\n\nAerial view of a data centre surrounded by roads and trees."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#data-centre-perimeter-1.03-miles",
+    "href": "slides/software-and-azure.html#data-centre-perimeter-1.03-miles",
+    "title": "Software & Azure",
+    "section": "Data centre perimeter · 1.03 miles",
+    "text": "Data centre perimeter · 1.03 miles\n\n\n\n\nThe same aerial view with a red outline marking the 1.03-mile perimeter."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#a-data-centre-campus",
+    "href": "slides/software-and-azure.html#a-data-centre-campus",
+    "title": "Software & Azure",
+    "section": "A data centre campus",
+    "text": "A data centre campus\n\n\n\n\nAerial view of several adjacent data centre buildings."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#data-centre-campus-wider-view",
+    "href": "slides/software-and-azure.html#data-centre-campus-wider-view",
+    "title": "Software & Azure",
+    "section": "Data centre campus · Wider view",
+    "text": "Data centre campus · Wider view\n\n\n\n\nA wider aerial view showing the campus buildings and surrounding roads."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#campus-perimeter-5.65-miles",
+    "href": "slides/software-and-azure.html#campus-perimeter-5.65-miles",
+    "title": "Software & Azure",
+    "section": "Campus perimeter · 5.65 miles",
+    "text": "Campus perimeter · 5.65 miles\n\n\n\n\nAerial campus view with a red outline marking the 5.65-mile perimeter."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#azure-regions-east-us-and-east-us-2",
+    "href": "slides/software-and-azure.html#azure-regions-east-us-and-east-us-2",
+    "title": "Software & Azure",
+    "section": "Azure regions · East US and East US 2",
+    "text": "Azure regions · East US and East US 2\n\n East US East US 2"
+  },
+  {
+    "objectID": "slides/software-and-azure.html#data-centres-in-the-surrounding-region",
+    "href": "slides/software-and-azure.html#data-centres-in-the-surrounding-region",
+    "title": "Software & Azure",
+    "section": "Data centres in the surrounding region",
+    "text": "Data centres in the surrounding region\n\n\n\n\nAerial view zoomed out to show the surrounding region and nearby data centre campuses."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#whats-inside",
+    "href": "slides/software-and-azure.html#whats-inside",
+    "title": "Software & Azure",
+    "section": "What’s inside?",
+    "text": "What’s inside?\n\n\n\n\n\nRows of server racks in a data centre.\n\n\n\n\n\n\n\nIndustrial pipes and cooling equipment in a data centre."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#why-all-these-computers",
+    "href": "slides/software-and-azure.html#why-all-these-computers",
+    "title": "Software & Azure",
+    "section": "Why all these computers?",
+    "text": "Why all these computers?\n\nScalability\nCost efficiency\nEase of use\nSpeed of deployment"
+  },
+  {
+    "objectID": "slides/software-and-azure.html#cloud-basics-building-and-renting",
+    "href": "slides/software-and-azure.html#cloud-basics-building-and-renting",
+    "title": "Software & Azure",
+    "section": "Cloud basics · Building and renting",
+    "text": "Cloud basics · Building and renting\n\n\n\n\n\n\n\nBuild and maintain it yourself\nCloud equivalent\n\n\n\n\nBuild a server\nRent a virtual machine\n\n\nDevelop your own messaging system\nUse a service such as Teams or Slack\n\n\nBuild a fully custom platform\nUse a platform such as Databricks or GitHub"
+  },
+  {
+    "objectID": "slides/software-and-azure.html#cloud-basics-service-models",
+    "href": "slides/software-and-azure.html#cloud-basics-service-models",
+    "title": "Software & Azure",
+    "section": "Cloud basics · Service models",
+    "text": "Cloud basics · Service models\n\n\n\nService model\nExamples from the lecture\n\n\n\n\nInfrastructure as a Service (IaaS)\nVirtual machines\n\n\nSoftware as a Service (SaaS)\nTeams, Slack\n\n\nPlatform as a Service (PaaS)\nDatabricks, GitHub"
+  },
+  {
+    "objectID": "slides/software-and-azure.html#azure-terminology",
+    "href": "slides/software-and-azure.html#azure-terminology",
+    "title": "Software & Azure",
+    "section": "Azure terminology",
+    "text": "Azure terminology\nSubscription → Resource group → Resources\n\n\nCompute and networking\n\nVirtual machines\nContainer Apps\nNetwork connections\n\n\n\nStorage and databases\n\nStorage accounts\nAzure Cosmos DB\nAzure Database for PostgreSQL flexible servers\nAzure Cache for Redis\n\n\n\nAnalytics and AI\n\nAzure Databricks\nAI Search\nFace APIs\nContent moderators\nLanguage\nAzure OpenAI"
+  },
+  {
+    "objectID": "slides/software-and-azure.html#resources-for-you",
+    "href": "slides/software-and-azure.html#resources-for-you",
+    "title": "Software & Azure",
+    "section": "Resources for you",
+    "text": "Resources for you\n\n\nHost\n\nContainer Apps — Host an API or back end and scale down as needed.\nStatic Web Apps — Host a website.\n\n\n\nAutomate\n\nFunctions — Run code on demand to host an API or respond to events.\nLogic Apps — Respond to events such as file uploads.\n\n\n\nStorage and identity\n\nEntra ID — Manage identities and access.\n\n\n\nDatabricks compute naming conventions"
+  },
+  {
+    "objectID": "slides/software-and-azure.html#cost-management",
+    "href": "slides/software-and-azure.html#cost-management",
+    "title": "Software & Azure",
+    "section": "Cost management",
+    "text": "Cost management\n\nCloud costs can be hard to predict.\nVerify AI-generated estimates against the resources and pricing you plan to use.\nSet budgets."
+  },
+  {
+    "objectID": "slides/software-and-azure.html#cost-management-case-study",
+    "href": "slides/software-and-azure.html#cost-management-case-study",
+    "title": "Software & Azure",
+    "section": "Cost management · Case study",
+    "text": "Cost management · Case study\n\n\n\nConfiguration\nMonthly estimate in the case study\n\n\n\n\nInitial · 4 virtual machines\n$90\n\n\nAI revision · 1 virtual machine, 3 Azure Container Apps\n$180\n\n\nSecond revision · 2 virtual machines\n$40\n\n\n\n\n\n\n\nAzure cost dashboard from the case study with chart annotations at $6.20 and $30.59.\n\n\n\nChart annotations from the original case study: $6.20 and $30.59."
+  },
+  {
+    "objectID": "weeks/week-7.html",
+    "href": "weeks/week-7.html",
+    "title": "Week 7",
+    "section": "",
+    "text": "Introduction\nThis week marks the completion of the mini individual project. Students will present their work and reflect on teamwork and collaboration as we prepare to transition to the final project.\n\n\nLearning goals\n\nPresent and communicate the mini individual project\nReflect on project development and lessons learned\nUnderstand team dynamics using the DISC framework\nPrepare for the transition to the final team project\n\n\n\nLecture - Q&A\nFinal questions and preparation for the mini project presentation.\n\n\nLab - Mini Project Poster Presentations\nStudents present their mini individual projects and share their findings, approaches, and lessons learned.\n\n\nDiscussion - DISC Assessment of the Team\nIntroduction to the DISC framework and assessment of team dynamics.\n\n\nAssignment\nComplete the DISC assessment.\n\n\nLooking ahead\nAfter this week, the course shifts from the individual mini project to the final team project. We will begin working with real-world agricultural data and project partners.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 7"
+    ]
+  },
+  {
+    "objectID": "weeks/week-13.html",
+    "href": "weeks/week-13.html",
+    "title": "Week 13",
+    "section": "",
+    "text": "Introduction\nTeams begin bringing their final projects together and preparing to communicate their findings.\n\n\nLearning goals\n\nRefine project results\nImprove data visualization and communication\nConnect findings to the agricultural problem\nPrepare project documentation\n\n\n\nLecture - Final Project Work\nGuidance and support for final project development and communication.\n\n\nLab - Final Project Work\nTeams refine analysis, visualizations, documentation, and deliverables.\n\n\nDiscussion - Project Feedback\nTeams review their progress and receive feedback on their final project.\n\n\nAssignment\nContinue final project development and prepare materials for final submission.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 13"
+    ]
+  },
+  {
+    "objectID": "weeks/week-15.html",
+    "href": "weeks/week-15.html",
+    "title": "Week 15 and 16",
+    "section": "",
+    "text": "Introduction\nThe final week brings together the skills developed throughout the semester through the completion and submission of the final project.\n\n\nLearning goals\n\nComplete and submit the final project\nCommunicate final project outcomes\nReflect on the semester and lessons learned\nIdentify next steps in data science for agriculture\n\n\n\nLecture - Final Project Wrap-up\nFinal project preparation and submission guidance.\n\n\nLab - Final Project Submission\nFinal project deliverables are due on Monday December 7.\n\n\nDiscussion - Course Wrap-up & Reflection\nReflect on the course, project experience, tools learned, and applications of data science in agriculture.\n\n\nAssignment\nSubmit the final project deliverables.\n\nBack to course schedule ⏎"
+  },
+  {
+    "objectID": "weeks/week-10.html",
+    "href": "weeks/week-10.html",
+    "title": "Week 10",
+    "section": "",
+    "text": "Introduction\nTeams continue developing their final projects, moving from project planning toward data collection, organization, and analysis.\n\n\nLearning goals\n\nRefine the final project question and objectives\nOrganize and prepare project data\nApply appropriate data science tools and methods\nWork effectively as a project team\n\n\n\nLecture - Final Project Development\nGuidance on project development, data preparation, and selecting appropriate approaches for the project question.\n\n\nLab - Final Project Work\nTeam-based project development, data organization, coding, and troubleshooting.\n\n\nDiscussion - Project Check-in\nTeams share progress, challenges, and next steps.\n\n\nAssignment\nContinue final project development and document project progress in GitHub.\n\n\nLooking ahead\nNext week we will continue developing the project, with increasing focus on analysis and modeling.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 10"
+    ]
+  },
+  {
+    "objectID": "weeks/week-14.html",
+    "href": "weeks/week-14.html",
+    "title": "Week 14",
+    "section": "",
+    "text": "Introduction\nTeams use this week to finalize their analysis, results, documentation, and project deliverables.\n\n\nLearning goals\n\nFinalize project analysis and results\nEnsure code and data are organized\nComplete project documentation\nPrepare final deliverables\n\n\n\nLecture - Final Project Work\nGuidance and support for final project completion.\n\n\nLab - Final Project Work\nDedicated team time for analysis, documentation, and final deliverable preparation.\n\n\nDiscussion - Final Project Check-in\nFinal project review, troubleshooting, and feedback.\n\n\nAssignment\nComplete the final project deliverables and prepare for submission.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 14"
+    ]
+  },
+  {
+    "objectID": "weeks/week-6.html",
+    "href": "weeks/week-6.html",
+    "title": "Week 6",
+    "section": "",
+    "text": "Introduction\nThis week provides additional time to develop, test, and refine the mini individual project before the final presentation milestone.\n\n\nLearning goals\n\nContinue developing the mini individual project\nApply feedback to improve the project\nPractice reproducible coding and project organization\nPrepare the project for presentation\n\n\n\nLecture - ML and AI Basics\nIntroduction to machine learning and artificial intelligence, with examples from agriculture (Supervised vs. unsupervised learning in agricultural contexts) (Part 2)\n\n\nLab - Work on Mini Individual Project\nHands-on project development, troubleshooting, and instructor feedback.\n\n\nDiscussion - Q&A\nPeer discussion and feedback on project progress.\n\n\nAssignment\nSubmit a progress update on the mini individual project and ensure your latest project work and commits are submitted through Canvas.\n\n\nLooking ahead\nNext week we will present the mini projects and complete a DISC team assessment. After that, the course will shift toward the final team project.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 6"
+    ]
+  },
+  {
+    "objectID": "weeks/week-8.html",
+    "href": "weeks/week-8.html",
+    "title": "Week 8",
+    "section": "",
+    "text": "Introduction\nThis week is the transition point between the mini individual project and the final team project.\n\n\nLearning goals\n\nReflect on the mini project experience\nUnderstand the expectations for the final project\nPrepare for working with real-world agricultural data\n\n\n\nLecture / Lab / Discussion - TBD\nFall Break.\nDiscussion: we will test our final product of the mini project on the hold out IDs that can be found on Canvas. You can check your models accuracy as if it is at a farm using this website. Please reflect on your accuracy, the suitability of your model to predict the labels of this set and how good of an indicator this is for industry readiness.\n\n\nLooking ahead\nNext week we will officially kick off the final project, establish teams and project goals, and visit a farm to understand agricultural data collection in practice.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 8"
+    ]
+  },
+  {
+    "objectID": "weeks/week-1.html",
+    "href": "weeks/week-1.html",
+    "title": "Week 1",
+    "section": "",
+    "text": "Introduction\nWelcome to Data Science Applications in Agriculture! In this course, we explore how data science, programming, AI, and digital technologies can be applied to real-world agricultural problems and decision-making.\n\n\nLearning goals\n\nUnderstand the course structure, expectations, and semester projects\nGet to know the instructional team and project topics\nUnderstand the role of data science in agriculture\nSet up a programming environment and run basic Python code\n\nPlease take a moment to fill in this form so we can tailor the course to your needs: Pre-course questionnaire\n\n\nLecture - Course Overview\nIntroduction to the course, expectations, semester projects, and applications of data science in agriculture.\n\n\nLab - Toolbox: IDEs, Programming Languages & Vibe Coding\nIntroduction to common development tools, including VS Code, Google Colab, Cursor, PyCharm, RStudio, and Claude Cowork.\nStudents will set up VS Code for Python and run a basic Python program.\n\n\nDiscussion - Data Science in Agriculture\nWhat is data science, and how is it changing agriculture?\nTopics include data lineage, satellite data, AI agents, and packages and environment management.\n\n\nAssignment\n\nRun a provided Python program using one of the IDEs introduced in class and submit a screenshot showing successful execution.\nProfile on Github Education shared through Canvas\n\n\n\nLooking ahead\nNext week we will introduce Git and GitHub to help us track, organize, and collaborate on our code and projects.\n\nBack to course schedule",
+    "crumbs": [
+      "Weekly materials",
+      "Week 1"
+    ]
+  },
+  {
+    "objectID": "weeks/week-12.html",
+    "href": "weeks/week-12.html",
+    "title": "Week 12",
+    "section": "",
+    "text": "Introduction\nThis week focuses on developing, refining, and interpreting the results of the final project.\n\n\nLearning goals\n\nRefine project analysis\nInterpret and evaluate results\nImprove project visualizations\nAddress project challenges and limitations\n\n\n\nLecture - Final Project Work\nGuidance and support for final project development.\n\n\nLab - Final Project Work\nTeams continue analysis, modeling, visualization, and project documentation.\n\n\nDiscussion - Project Check-in\nPeer and instructor feedback on project progress.\n\n\nAssignment\nContinue final project development and incorporate feedback into the project.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 12"
+    ]
+  },
+  {
+    "objectID": "weeks/week-11.html",
+    "href": "weeks/week-11.html",
+    "title": "Week 11",
+    "section": "",
+    "text": "Introduction\nTeams continue working on their final projects, moving from project planning toward analysis and results.\n\n\nLearning goals\n\nContinue analyzing project data\nApply appropriate data science methods\nInterpret preliminary results\nRefine the project based on feedback\n\n\n\nLecture - Final Project Work\nGuidance and support for ongoing project development.\n\n\nLab - Final Project Work\nTeam-based analysis, coding, visualization, and troubleshooting.\n\n\nDiscussion - Project Check-in\nTeams share progress and discuss challenges and next steps.\n\n\nAssignment\nSubmit a project progress update and maintain organized project files and commits.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 11"
+    ]
+  },
+  {
+    "objectID": "weeks/week-2.html",
+    "href": "weeks/week-2.html",
+    "title": "Week 2",
+    "section": "",
+    "text": "Introduction\nThis week we move from writing code individually to managing and collaborating on code. We introduce Git, GitHub, branching, and basic principles for making data and code more reproducible.\n\n\nLearning goals\n\nUnderstand the fundamentals of Git and GitHub\nCreate and manage a GitHub repository\nUnderstand commits, issues, branches, and merge conflicts\nApply naming conventions and FAIR data principles\n\n\n\nLecture - Version Control Systems & Integration\nIntroduction to Git and GitHub, repository structure, commits, and collaborative workflows.\n\n\nLab - Broken Online, Merge Conflicts & Branching\nHands-on practice with the Octocat for GitHub workflows, resolving merge conflicts, creating branches, and merging changes.\n\n\nDiscussion - Naming Conventions & FAIR Principles\nWhy do consistent naming and data management practices matter?\nIntroduction to file and variable naming conventions and the FAIR principles: Findable, Accessible, Interoperable, and Reusable.\n\n\nAssignment\nPart 1: GitHub Education 1. Create a GitHub profile. 2. Create a public repository. 3. Share the repository through Canvas.\nPart 2: GitHub and Branching 1. Connect to the assigned repository. 2. Create a branch. 3. Create a merge conflict. 4. Try to merge the branch. 5. Resolve the merge conflict and complete the merge.\n\n\nLooking ahead\nNext week we will move from managing code to working with cloud computing, APIs, and agricultural data infrastructure.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 2"
+    ]
+  },
+  {
+    "objectID": "weeks/week-5.html",
+    "href": "weeks/week-5.html",
+    "title": "Week 5",
+    "section": "",
+    "text": "Introduction\nThis week is focused on applying the tools and concepts learned so far to a small individual data science project.\n\n\nLearning goals\n\nDevelop and refine the mini individual project plan\nLearn how to inspect data and clean data accordingly\nLearn about evaluating model performance of a classification algorithm\nPractice organizing code, data, and project workflows\nGet feedback and troubleshoot project challenges\n\n\n\nLecture - ML and AI project flow\nIntroduction to machine learning and artificial intelligence, focust on the different steps needed to get to a final poster presentation\n\n\nLab - Work on Mini Individual Project\nDedicated hands-on time for project development, troubleshooting, and instructor support. The focus this week lies on data inspection and data cleaning.\n\n\nDiscussion - Creating your first labeling algorithm and evaluating its performance\nCreate a labeling algorithm hands on based on the people in the class and use the pruned version of this model to learn about model performance evaluation such as accuracy, confusion matrix , sensitivity/specificity etc.\n\n\nAssignment\nSubmit a progress update on your mini individual project.\n\n\nLooking ahead\nThe mini project will prepare you for the larger team-based final project. We will soon introduce the expectations for working with real farm data and collaborating with farmers.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 5"
+    ]
+  },
+  {
+    "objectID": "weeks/week-4.html",
+    "href": "weeks/week-4.html",
+    "title": "Week 4",
+    "section": "",
+    "text": "Introduction\nThis week we move from managing agricultural data to using it for prediction and learning. We introduce the foundations of machine learning and AI and begin exploring how these approaches can support agricultural applications.\n\n\nLearning goals\n\nUnderstand the basic concepts of machine learning and artificial intelligence\nDistinguish between supervised and unsupervised learning\nSet up a mini individual project\nExplore packages, Hugging Face models, and model serving\n\n\n\nLecture - ML and AI Basics\nIntroduction to machine learning and artificial intelligence, with examples from agriculture (Part 1)\n\n\nLab - Project Mini: Packages, Hugging Face & Model Serving\nIntroduction to the mini individual project and explore Python packages, Hugging Face models, and basic model serving.\n\n\nDiscussion - Software licenses\nWhy does a liscense matter and how to pick the right one for your project?\n\n\nAssignment\nSubmit a concept note outlining your plan for a mini individual project. Update your README to include your individual project plan, and submit the GitHub repository link to Canvas.\n\n\nLooking ahead\nNext week we will begin working on the mini individual projects, applying the tools and concepts introduced so far.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 4"
+    ]
+  },
+  {
+    "objectID": "weeks/week-3.html",
+    "href": "weeks/week-3.html",
+    "title": "Week 3",
+    "section": "",
+    "text": "Introduction\nAgricultural data are increasingly collected, stored, and processed across cloud platforms and connected systems. This week we explore the infrastructure and governance needed to work with these data responsibly.\n\n\nLearning goals\n\nUnderstand basic concepts of cloud computing, APIs, and data infrastructure\nConnect Git workflows with cloud-based computing\nUnderstand data governance and data lineage\nRecognize the importance of data agreements and responsible data use\n\n\n\nLecture - Cloud Computing, APIs & Hardware\nIntroduction to cloud computing, APIs, hardware, compute and storage, and cloud-based agricultural data workflows.\nTopics include Databricks and Git integration (creating a notebook, reading the data and making a basic data profile), data agreements and licensing.\n\n\nLab - Cloud-Based Data Workflow\nHands-on introduction to a simple cloud-based workflow using Git and Databricks.\n\n\nDiscussion - Data Governance & Data Lineage\nHow do we know where agricultural data come from, how they have been changed, and who can use them?\nIntroduction to data governance and tracking data lineage in agricultural datasets.\n\n\nAssignment\n\nGet Databricks Education access as a student. Complete the student test/tutorial. Invite Dr. Miel to your Databricks workspace.\nCreate or use your personal GitHub repository and make sure the repository is set to PUBLIC.\nComplete the simple cloud-based workflow assignment using Git and Databricks. Submit the link to your GitHub page in Canvas.\nSelect an open-source license by following the provided flowchart. Add the selected license to your personal GitHub repository and submit the GitHub link in Canvas.\nComplete the Data Agreement Template. Upload the completed template to your personal GitHub repository and submit the GitHub link in Canvas.\n\n\n\nLooking ahead\nNext week we will introduce machine learning and artificial intelligence and begin connecting our data workflows to predictive models.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 3"
+    ]
+  },
+  {
+    "objectID": "weeks/week-9.html",
+    "href": "weeks/week-9.html",
+    "title": "Week 9",
+    "section": "",
+    "text": "Introduction\nThe final project begins this week. Students will transition from individual projects to a team-based real-world agricultural data science project.\n\n\nLearning goals\n\nUnderstand the final project scope and expectations\nConnect with real-world agricultural data and decision-making\nEstablish project teams, roles, and milestones\nBegin developing a project plan\n\n\n\nLecture - Final Project Kickoff\nIntroduction to the final project, project expectations, scope, and deliverables.\n\n\nLab - Farm Visit\nVisit a farm to observe agricultural data collection and understand how data are generated and used in practice.\n\n\nDiscussion - Final Project Planning\nTeams discuss their project objectives, roles, data needs, and initial milestones.\n\n\nAssignment\nDevelop an initial final project plan, including the project question, team roles, data needs, and next steps.\n\n\nLooking ahead\nThe following weeks will focus on developing the final project, from data acquisition and organization to analysis, modeling, and communication of results.\n\nBack to course schedule ⏎",
+    "crumbs": [
+      "Weekly materials",
+      "Week 9"
+    ]
+  },
+  {
     "objectID": "slides/disc-disc.html#context",
     "href": "slides/disc-disc.html#context",
     "title": "Lecture – DISC Assessment & Team Dynamics",
@@ -1302,167 +1683,6 @@
     "title": "Lecture – DISC Assessment & Team Dynamics",
     "section": "Remember",
     "text": "Remember\n\nDifferences are normal\nAwareness reduces friction\nAdaptation improves teams\n\nDISC gives us a shared language — what you do with it is up to you."
-  },
-  {
-    "objectID": "weeks/week-9.html",
-    "href": "weeks/week-9.html",
-    "title": "Week 9",
-    "section": "",
-    "text": "Introduction\nThe final project begins this week. Students will transition from individual projects to a team-based real-world agricultural data science project.\n\n\nLearning goals\n\nUnderstand the final project scope and expectations\nConnect with real-world agricultural data and decision-making\nEstablish project teams, roles, and milestones\nBegin developing a project plan\n\n\n\nLecture - Final Project Kickoff\nIntroduction to the final project, project expectations, scope, and deliverables.\n\n\nLab - Farm Visit\nVisit a farm to observe agricultural data collection and understand how data are generated and used in practice.\n\n\nDiscussion - Final Project Planning\nTeams discuss their project objectives, roles, data needs, and initial milestones.\n\n\nAssignment\nDevelop an initial final project plan, including the project question, team roles, data needs, and next steps.\n\n\nLooking ahead\nThe following weeks will focus on developing the final project, from data acquisition and organization to analysis, modeling, and communication of results.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 9"
-    ]
-  },
-  {
-    "objectID": "weeks/week-3.html",
-    "href": "weeks/week-3.html",
-    "title": "Week 3",
-    "section": "",
-    "text": "Introduction\nAgricultural data are increasingly collected, stored, and processed across cloud platforms and connected systems. This week we explore the infrastructure and governance needed to work with these data responsibly.\n\n\nLearning goals\n\nUnderstand basic concepts of cloud computing, APIs, and data infrastructure\nConnect Git workflows with cloud-based computing\nUnderstand data governance and data lineage\nRecognize the importance of data agreements and responsible data use\n\n\n\nLecture - Cloud Computing, APIs & Hardware\nIntroduction to cloud computing, APIs, hardware, compute and storage, and cloud-based agricultural data workflows.\nTopics include Databricks and Git integration (creating a notebook, reading the data and making a basic data profile), data agreements and licensing.\n\n\nLab - Cloud-Based Data Workflow\nHands-on introduction to a simple cloud-based workflow using Git and Databricks.\n\n\nDiscussion - Data Governance & Data Lineage\nHow do we know where agricultural data come from, how they have been changed, and who can use them?\nIntroduction to data governance and tracking data lineage in agricultural datasets.\n\n\nAssignment\n\nGet Databricks Education access as a student. Complete the student test/tutorial. Invite Dr. Miel to your Databricks workspace.\nCreate or use your personal GitHub repository and make sure the repository is set to PUBLIC.\nComplete the simple cloud-based workflow assignment using Git and Databricks. Submit the link to your GitHub page in Canvas.\nSelect an open-source license by following the provided flowchart. Add the selected license to your personal GitHub repository and submit the GitHub link in Canvas.\nComplete the Data Agreement Template. Upload the completed template to your personal GitHub repository and submit the GitHub link in Canvas.\n\n\n\nLooking ahead\nNext week we will introduce machine learning and artificial intelligence and begin connecting our data workflows to predictive models.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 3"
-    ]
-  },
-  {
-    "objectID": "weeks/week-4.html",
-    "href": "weeks/week-4.html",
-    "title": "Week 4",
-    "section": "",
-    "text": "Introduction\nThis week we move from managing agricultural data to using it for prediction and learning. We introduce the foundations of machine learning and AI and begin exploring how these approaches can support agricultural applications.\n\n\nLearning goals\n\nUnderstand the basic concepts of machine learning and artificial intelligence\nDistinguish between supervised and unsupervised learning\nSet up a mini individual project\nExplore packages, Hugging Face models, and model serving\n\n\n\nLecture - ML and AI Basics\nIntroduction to machine learning and artificial intelligence, with examples from agriculture (Part 1)\n\n\nLab - Project Mini: Packages, Hugging Face & Model Serving\nIntroduction to the mini individual project and explore Python packages, Hugging Face models, and basic model serving.\n\n\nDiscussion - Software licenses\nWhy does a liscense matter and how to pick the right one for your project?\n\n\nAssignment\nSubmit a concept note outlining your plan for a mini individual project. Update your README to include your individual project plan, and submit the GitHub repository link to Canvas.\n\n\nLooking ahead\nNext week we will begin working on the mini individual projects, applying the tools and concepts introduced so far.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 4"
-    ]
-  },
-  {
-    "objectID": "weeks/week-5.html",
-    "href": "weeks/week-5.html",
-    "title": "Week 5",
-    "section": "",
-    "text": "Introduction\nThis week is focused on applying the tools and concepts learned so far to a small individual data science project.\n\n\nLearning goals\n\nDevelop and refine the mini individual project plan\nLearn how to inspect data and clean data accordingly\nLearn about evaluating model performance of a classification algorithm\nPractice organizing code, data, and project workflows\nGet feedback and troubleshoot project challenges\n\n\n\nLecture - ML and AI project flow\nIntroduction to machine learning and artificial intelligence, focust on the different steps needed to get to a final poster presentation\n\n\nLab - Work on Mini Individual Project\nDedicated hands-on time for project development, troubleshooting, and instructor support. The focus this week lies on data inspection and data cleaning.\n\n\nDiscussion - Creating your first labeling algorithm and evaluating its performance\nCreate a labeling algorithm hands on based on the people in the class and use the pruned version of this model to learn about model performance evaluation such as accuracy, confusion matrix , sensitivity/specificity etc.\n\n\nAssignment\nSubmit a progress update on your mini individual project.\n\n\nLooking ahead\nThe mini project will prepare you for the larger team-based final project. We will soon introduce the expectations for working with real farm data and collaborating with farmers.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 5"
-    ]
-  },
-  {
-    "objectID": "weeks/week-2.html",
-    "href": "weeks/week-2.html",
-    "title": "Week 2",
-    "section": "",
-    "text": "Introduction\nThis week we move from writing code individually to managing and collaborating on code. We introduce Git, GitHub, branching, and basic principles for making data and code more reproducible.\n\n\nLearning goals\n\nUnderstand the fundamentals of Git and GitHub\nCreate and manage a GitHub repository\nUnderstand commits, issues, branches, and merge conflicts\nApply naming conventions and FAIR data principles\n\n\n\nLecture - Version Control Systems & Integration\nIntroduction to Git and GitHub, repository structure, commits, and collaborative workflows.\n\n\nLab - Broken Online, Merge Conflicts & Branching\nHands-on practice with the Octocat for GitHub workflows, resolving merge conflicts, creating branches, and merging changes.\n\n\nDiscussion - Naming Conventions & FAIR Principles\nWhy do consistent naming and data management practices matter?\nIntroduction to file and variable naming conventions and the FAIR principles: Findable, Accessible, Interoperable, and Reusable.\n\n\nAssignment\nPart 1: GitHub Education 1. Create a GitHub profile. 2. Create a public repository. 3. Share the repository through Canvas.\nPart 2: GitHub and Branching 1. Connect to the assigned repository. 2. Create a branch. 3. Create a merge conflict. 4. Try to merge the branch. 5. Resolve the merge conflict and complete the merge.\n\n\nLooking ahead\nNext week we will move from managing code to working with cloud computing, APIs, and agricultural data infrastructure.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 2"
-    ]
-  },
-  {
-    "objectID": "weeks/week-11.html",
-    "href": "weeks/week-11.html",
-    "title": "Week 11",
-    "section": "",
-    "text": "Introduction\nTeams continue working on their final projects, moving from project planning toward analysis and results.\n\n\nLearning goals\n\nContinue analyzing project data\nApply appropriate data science methods\nInterpret preliminary results\nRefine the project based on feedback\n\n\n\nLecture - Final Project Work\nGuidance and support for ongoing project development.\n\n\nLab - Final Project Work\nTeam-based analysis, coding, visualization, and troubleshooting.\n\n\nDiscussion - Project Check-in\nTeams share progress and discuss challenges and next steps.\n\n\nAssignment\nSubmit a project progress update and maintain organized project files and commits.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 11"
-    ]
-  },
-  {
-    "objectID": "weeks/week-12.html",
-    "href": "weeks/week-12.html",
-    "title": "Week 12",
-    "section": "",
-    "text": "Introduction\nThis week focuses on developing, refining, and interpreting the results of the final project.\n\n\nLearning goals\n\nRefine project analysis\nInterpret and evaluate results\nImprove project visualizations\nAddress project challenges and limitations\n\n\n\nLecture - Final Project Work\nGuidance and support for final project development.\n\n\nLab - Final Project Work\nTeams continue analysis, modeling, visualization, and project documentation.\n\n\nDiscussion - Project Check-in\nPeer and instructor feedback on project progress.\n\n\nAssignment\nContinue final project development and incorporate feedback into the project.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 12"
-    ]
-  },
-  {
-    "objectID": "weeks/week-1.html",
-    "href": "weeks/week-1.html",
-    "title": "Week 1",
-    "section": "",
-    "text": "Introduction\nWelcome to Data Science Applications in Agriculture! In this course, we explore how data science, programming, AI, and digital technologies can be applied to real-world agricultural problems and decision-making.\n\n\nLearning goals\n\nUnderstand the course structure, expectations, and semester projects\nGet to know the instructional team and project topics\nUnderstand the role of data science in agriculture\nSet up a programming environment and run basic Python code\n\nPlease take a moment to fill in this form so we can tailor the course to your needs: Pre-course questionnaire\n\n\nLecture - Course Overview\nIntroduction to the course, expectations, semester projects, and applications of data science in agriculture.\n\n\nLab - Toolbox: IDEs, Programming Languages & Vibe Coding\nIntroduction to common development tools, including VS Code, Google Colab, Cursor, PyCharm, RStudio, and Claude Cowork.\nStudents will set up VS Code for Python and run a basic Python program.\n\n\nDiscussion - Data Science in Agriculture\nWhat is data science, and how is it changing agriculture?\nTopics include data lineage, satellite data, AI agents, and packages and environment management.\n\n\nAssignment\n\nRun a provided Python program using one of the IDEs introduced in class and submit a screenshot showing successful execution.\nProfile on Github Education shared through Canvas\n\n\n\nLooking ahead\nNext week we will introduce Git and GitHub to help us track, organize, and collaborate on our code and projects.\n\nBack to course schedule",
-    "crumbs": [
-      "Weekly materials",
-      "Week 1"
-    ]
-  },
-  {
-    "objectID": "weeks/week-8.html",
-    "href": "weeks/week-8.html",
-    "title": "Week 8",
-    "section": "",
-    "text": "Introduction\nThis week is the transition point between the mini individual project and the final team project.\n\n\nLearning goals\n\nReflect on the mini project experience\nUnderstand the expectations for the final project\nPrepare for working with real-world agricultural data\n\n\n\nLecture / Lab / Discussion - TBD\nFall Break.\nDiscussion: we will test our final product of the mini project on the hold out IDs that can be found on Canvas. You can check your models accuracy as if it is at a farm using this website. Please reflect on your accuracy, the suitability of your model to predict the labels of this set and how good of an indicator this is for industry readiness.\n\n\nLooking ahead\nNext week we will officially kick off the final project, establish teams and project goals, and visit a farm to understand agricultural data collection in practice.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 8"
-    ]
-  },
-  {
-    "objectID": "weeks/week-6.html",
-    "href": "weeks/week-6.html",
-    "title": "Week 6",
-    "section": "",
-    "text": "Introduction\nThis week provides additional time to develop, test, and refine the mini individual project before the final presentation milestone.\n\n\nLearning goals\n\nContinue developing the mini individual project\nApply feedback to improve the project\nPractice reproducible coding and project organization\nPrepare the project for presentation\n\n\n\nLecture - ML and AI Basics\nIntroduction to machine learning and artificial intelligence, with examples from agriculture (Supervised vs. unsupervised learning in agricultural contexts) (Part 2)\n\n\nLab - Work on Mini Individual Project\nHands-on project development, troubleshooting, and instructor feedback.\n\n\nDiscussion - Q&A\nPeer discussion and feedback on project progress.\n\n\nAssignment\nSubmit a progress update on the mini individual project and ensure your latest project work and commits are submitted through Canvas.\n\n\nLooking ahead\nNext week we will present the mini projects and complete a DISC team assessment. After that, the course will shift toward the final team project.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 6"
-    ]
-  },
-  {
-    "objectID": "weeks/week-14.html",
-    "href": "weeks/week-14.html",
-    "title": "Week 14",
-    "section": "",
-    "text": "Introduction\nTeams use this week to finalize their analysis, results, documentation, and project deliverables.\n\n\nLearning goals\n\nFinalize project analysis and results\nEnsure code and data are organized\nComplete project documentation\nPrepare final deliverables\n\n\n\nLecture - Final Project Work\nGuidance and support for final project completion.\n\n\nLab - Final Project Work\nDedicated team time for analysis, documentation, and final deliverable preparation.\n\n\nDiscussion - Final Project Check-in\nFinal project review, troubleshooting, and feedback.\n\n\nAssignment\nComplete the final project deliverables and prepare for submission.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 14"
-    ]
-  },
-  {
-    "objectID": "weeks/week-10.html",
-    "href": "weeks/week-10.html",
-    "title": "Week 10",
-    "section": "",
-    "text": "Introduction\nTeams continue developing their final projects, moving from project planning toward data collection, organization, and analysis.\n\n\nLearning goals\n\nRefine the final project question and objectives\nOrganize and prepare project data\nApply appropriate data science tools and methods\nWork effectively as a project team\n\n\n\nLecture - Final Project Development\nGuidance on project development, data preparation, and selecting appropriate approaches for the project question.\n\n\nLab - Final Project Work\nTeam-based project development, data organization, coding, and troubleshooting.\n\n\nDiscussion - Project Check-in\nTeams share progress, challenges, and next steps.\n\n\nAssignment\nContinue final project development and document project progress in GitHub.\n\n\nLooking ahead\nNext week we will continue developing the project, with increasing focus on analysis and modeling.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 10"
-    ]
-  },
-  {
-    "objectID": "weeks/week-15.html",
-    "href": "weeks/week-15.html",
-    "title": "Week 15 and 16",
-    "section": "",
-    "text": "Introduction\nThe final week brings together the skills developed throughout the semester through the completion and submission of the final project.\n\n\nLearning goals\n\nComplete and submit the final project\nCommunicate final project outcomes\nReflect on the semester and lessons learned\nIdentify next steps in data science for agriculture\n\n\n\nLecture - Final Project Wrap-up\nFinal project preparation and submission guidance.\n\n\nLab - Final Project Submission\nFinal project deliverables are due on Monday December 7.\n\n\nDiscussion - Course Wrap-up & Reflection\nReflect on the course, project experience, tools learned, and applications of data science in agriculture.\n\n\nAssignment\nSubmit the final project deliverables.\n\nBack to course schedule ⏎"
-  },
-  {
-    "objectID": "weeks/week-13.html",
-    "href": "weeks/week-13.html",
-    "title": "Week 13",
-    "section": "",
-    "text": "Introduction\nTeams begin bringing their final projects together and preparing to communicate their findings.\n\n\nLearning goals\n\nRefine project results\nImprove data visualization and communication\nConnect findings to the agricultural problem\nPrepare project documentation\n\n\n\nLecture - Final Project Work\nGuidance and support for final project development and communication.\n\n\nLab - Final Project Work\nTeams refine analysis, visualizations, documentation, and deliverables.\n\n\nDiscussion - Project Feedback\nTeams review their progress and receive feedback on their final project.\n\n\nAssignment\nContinue final project development and prepare materials for final submission.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 13"
-    ]
-  },
-  {
-    "objectID": "weeks/week-7.html",
-    "href": "weeks/week-7.html",
-    "title": "Week 7",
-    "section": "",
-    "text": "Introduction\nThis week marks the completion of the mini individual project. Students will present their work and reflect on teamwork and collaboration as we prepare to transition to the final project.\n\n\nLearning goals\n\nPresent and communicate the mini individual project\nReflect on project development and lessons learned\nUnderstand team dynamics using the DISC framework\nPrepare for the transition to the final team project\n\n\n\nLecture - Q&A\nFinal questions and preparation for the mini project presentation.\n\n\nLab - Mini Project Poster Presentations\nStudents present their mini individual projects and share their findings, approaches, and lessons learned.\n\n\nDiscussion - DISC Assessment of the Team\nIntroduction to the DISC framework and assessment of team dynamics.\n\n\nAssignment\nComplete the DISC assessment.\n\n\nLooking ahead\nAfter this week, the course shifts from the individual mini project to the final team project. We will begin working with real-world agricultural data and project partners.\n\nBack to course schedule ⏎",
-    "crumbs": [
-      "Weekly materials",
-      "Week 7"
-    ]
   },
   {
     "objectID": "slides/disc-4-license.html#why-does-the-license-matter",
@@ -1906,15 +2126,88 @@
     "text": "Variable Naming Pattern\nRecommended template:\n``"
   },
   {
-    "objectID": "supplemental/extra-1.html",
-    "href": "supplemental/extra-1.html",
-    "title": "Extras",
-    "section": "",
-    "text": "Note\n\n\n\nComing soon",
-    "crumbs": [
-      "Supplemental notes",
-      "Operations in Python"
-    ]
+    "objectID": "slides/lecture-slides_data_gouvernance.html#fair-data-principles",
+    "href": "slides/lecture-slides_data_gouvernance.html#fair-data-principles",
+    "title": "From Raw Files to Trusted Data",
+    "section": "FAIR data principles",
+    "text": "FAIR data principles\nHow the GEMS pipeline makes movement data findable, accessible, interoperable, and reusable.\n\n\nFindable\nPersistent identifiers and rich metadata make it possible to find studies and recordings by search.\n\n\nAccessible\nDocumented, authenticated access gives users a clear way to retrieve data according to their permissions.\n\n\nInteroperable\nStandard formats, units, and shared vocabularies let researchers combine data from different labs and devices.\n\n\nReusable\nProvenance, processing history, and licensing travel with the data so results can be reproduced and reanalysed.\n\n\nWilkinson et al., 2016, Scientific Data"
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#data-lineage-in-our-data-pipeline",
+    "href": "slides/lecture-slides_data_gouvernance.html#data-lineage-in-our-data-pipeline",
+    "title": "From Raw Files to Trusted Data",
+    "section": "Data lineage in our data pipeline",
+    "text": "Data lineage in our data pipeline\nTrack the journey from source to analysis.\n\n\nData collection\nCapture the source context.\n\nWho — Contributor or data manager\nWhere — Animal experiment\nHow — Live Excel via Teams\nStorage — Teams → Blob → UC Volumes\n\n\n\nData transformation\nRecord the rules and processing.\n\nGate — DUA, checklist, and change hash\nValidation — Stoplight checks on core and promised sheets\nTransformation — Cleaning, normalization, and unit conversion\nQuality control — Types, ranges, and required fields\n\n\n\nData delivery\nDeliver data ready to use.\n\nTables — Gold, analysis-ready data\nAPI — FastAPI with API keys\nDashboard — Interactive data exploration\nScripts — R and Python exports\n\n\n\nOne traceable journey · Live Excel → Bronze → Silver → Gold → Dashboard / API"
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#data-exchange-approaches",
+    "href": "slides/lecture-slides_data_gouvernance.html#data-exchange-approaches",
+    "title": "From Raw Files to Trusted Data",
+    "section": "Data exchange approaches",
+    "text": "Data exchange approaches\nDifferent ways to share and access data across multiple sources or organizations.\n\n\n\n\nThree approaches to sharing data across organizations: direct exchange, centralized integration, and federated access.\n\n\n\nNoor et al., 2026"
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#gems-data-pipeline",
+    "href": "slides/lecture-slides_data_gouvernance.html#gems-data-pipeline",
+    "title": "From Raw Files to Trusted Data",
+    "section": "GEMS data pipeline",
+    "text": "GEMS data pipeline\nFrom multiple labs to a unified, standardized data platform for analysis.\n\n\n\n\nThe GEMS pipeline runs from Excel data entry and Teams or SharePoint collaboration through Azure Blob Storage ingestion, Databricks processing and quality checks, and curated outputs."
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#data-we-collect",
+    "href": "slides/lecture-slides_data_gouvernance.html#data-we-collect",
+    "title": "From Raw Files to Trusted Data",
+    "section": "Data we collect",
+    "text": "Data we collect\n\n\n\n\nStudy workbook structure showing study identifiers, workbook domains, data groups, and tables for animal information, performance, gas measurements, and feed characteristics."
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#data-we-collect-data-entry-workbook-and-dua",
+    "href": "slides/lecture-slides_data_gouvernance.html#data-we-collect-data-entry-workbook-and-dua",
+    "title": "From Raw Files to Trusted Data",
+    "section": "Data we collect · Data entry workbook and DUA",
+    "text": "Data we collect · Data entry workbook and DUA\n\n\n\n\n\nExample data entry worksheet with instructions and fields for experiment records.\n\n\n\n\n\n\n\nData use agreement table listing required data variables and contributor commitments."
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#data-we-collect-data-entry-workbook",
+    "href": "slides/lecture-slides_data_gouvernance.html#data-we-collect-data-entry-workbook",
+    "title": "From Raw Files to Trusted Data",
+    "section": "Data we collect · Data entry workbook",
+    "text": "Data we collect · Data entry workbook\n\n\n\n\nWorkbook checklist tab showing completion status across categories such as contributor information, animal characteristics, experimental design, and feed components."
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#data-transformation-medallion-pipeline",
+    "href": "slides/lecture-slides_data_gouvernance.html#data-transformation-medallion-pipeline",
+    "title": "From Raw Files to Trusted Data",
+    "section": "Data transformation · Medallion pipeline",
+    "text": "Data transformation · Medallion pipeline\n\n\n\n\n\nMedallion architecture showing raw Excel and operational tables feeding bronze ingestion, silver validation and quality control, and gold publishing.\n\n\n\n\n\n\n\nDatabricks"
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#data-validation-operational-rule-book",
+    "href": "slides/lecture-slides_data_gouvernance.html#data-validation-operational-rule-book",
+    "title": "From Raw Files to Trusted Data",
+    "section": "Data validation · Operational rule book",
+    "text": "Data validation · Operational rule book\n\n\n\n\nOperational rule book with source sheets, column names, data types, required fields, and validation rules."
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#data-validation-unit-conversion",
+    "href": "slides/lecture-slides_data_gouvernance.html#data-validation-unit-conversion",
+    "title": "From Raw Files to Trusted Data",
+    "section": "Data validation · Unit conversion",
+    "text": "Data validation · Unit conversion\n\n\n\n\nUnit conversion table showing source fields, canonical and allowed units, and conversion formulas."
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#data-delivery-data-sharing-and-access",
+    "href": "slides/lecture-slides_data_gouvernance.html#data-delivery-data-sharing-and-access",
+    "title": "From Raw Files to Trusted Data",
+    "section": "Data delivery · Data sharing and access",
+    "text": "Data delivery · Data sharing and access\n\n\n\n\nData delivery diagram showing how researchers access Gold data through the Streamlit dashboard, FastAPI, and R or Python exports."
+  },
+  {
+    "objectID": "slides/lecture-slides_data_gouvernance.html#gems-dashboard-demonstration",
+    "href": "slides/lecture-slides_data_gouvernance.html#gems-dashboard-demonstration",
+    "title": "From Raw Files to Trusted Data",
+    "section": "GEMS dashboard demonstration",
+    "text": "GEMS dashboard demonstration\n\n  Open the GEMS dashboard video \n\nOpen the dashboard video"
   },
   {
     "objectID": "labs/lab-0.html",
@@ -2031,6 +2324,28 @@
     "crumbs": [
       "Project",
       "Description"
+    ]
+  },
+  {
+    "objectID": "project-description.html#examples-of-previous-projects",
+    "href": "project-description.html#examples-of-previous-projects",
+    "title": "Projects description",
+    "section": "Examples of previous projects",
+    "text": "Examples of previous projects\n\nRisk factors for large offspring syndrome in dairy calves. Students investigated potential risk factors for this rare condition associated with reproductive technologies, which can have substantial consequences for a farm. See the GitHub repo\nDecision support for dairy cow culling. Students used farm records to develop a tool that ranks cows as potential candidates for culling. The ranking helps farm managers identify which cows to review first. (See the GitHub repo)[https://github.com/Bovi-analytics/herdwise-backend]\nCow identification using computer vision. Students used milking parlor records and camera footage to develop a computer vision pipeline that identifies individual cows from video alone. (See the GitHub repo)[https://github.com/Bovi-analytics/Ansci4040FinalClassProject]",
+    "crumbs": [
+      "Project",
+      "Description"
+    ]
+  },
+  {
+    "objectID": "project-agreement.html",
+    "href": "project-agreement.html",
+    "title": "project-agreement project 2",
+    "section": "",
+    "text": "Your team will develop the project agreement together with Dr. Hostens. Be specific about the problem you will address, what your team will deliver, who is responsible and what the scope of your project is.\nThe example below shows how a previous team documented its project agreement. Final deliverable and assessment The success of this project should be judged based on completion of the project goal and the quality of final presentation delivery\nProject Completion: This project will be considered complete when the goal has been achieved. That is, a model is built and trained to identify cows that calved during a one-day period from three calving pens and can recognize at least one of these cows entering the milking parlor from Pen 51, using computer vision alone.\nPresentation: In the last week of class, we will give a 20-minute presentation to the course instructor, lab, and invited ARD members, followed by a Q&A. This presentation will be assessed by the following criteria:\nStatement of the project background, significance, and goal - An outline of group division and strategy - A brief overview from each group of procedural steps taken to achieve their team goal - Discussion of model performance and limitations - Future applications IMPORTANTLY: each project member should have sufficient theoretical understanding of the project, including portions their team was not assigned to. Every member should participate (speak) during the presentation and question answering. - A peer assessment may also be included in the final grade.",
+    "crumbs": [
+      "Project",
+      "Project agreement"
     ]
   },
   {
