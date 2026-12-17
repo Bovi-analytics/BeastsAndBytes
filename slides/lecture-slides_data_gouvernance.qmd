@@ -1,0 +1,188 @@
+---
+title: "From Raw Files to Trusted Data"
+subtitle: "Data lineage and governance in practice"
+author: "Puchun Niu, Enhong Liu, Hanlu Zhang, Ermias Kebreab, Jennifer Ellis, Mutian Niu, Stephanie Terry, Fran Cowley, Lyle Rode, and Miel Hostens"
+format:
+  revealjs:
+    theme: simple
+    css: lecture-slides.css
+    width: 1280
+    height: 720
+    margin: 0.06
+    slide-level: 2
+    slide-number: true
+    transition: none
+    title-slide-attributes:
+      data-background-image: images/cover-art.png
+      data-background-size: contain
+resources:
+  - images/cover-art.png
+  - images/dashboard-poster.png
+  - images/gems-dashboard.mp4
+---
+
+## FAIR data principles
+
+How the GEMS pipeline makes movement data findable, accessible, interoperable, and reusable.
+
+:::: {.card-grid .four-cards}
+
+::: {.slide-card}
+### Findable
+
+Persistent identifiers and rich metadata make it possible to find studies and recordings by search.
+:::
+
+::: {.slide-card}
+### Accessible
+
+Documented, authenticated access gives users a clear way to retrieve data according to their permissions.
+:::
+
+::: {.slide-card}
+### Interoperable
+
+Standard formats, units, and shared vocabularies let researchers combine data from different labs and devices.
+:::
+
+::: {.slide-card}
+### Reusable
+
+Provenance, processing history, and licensing travel with the data so results can be reproduced and reanalysed.
+:::
+
+::::
+
+[Wilkinson et al., 2016, *Scientific Data*](https://www.nature.com/articles/sdata201618)
+
+## Data lineage in our data pipeline {.compact}
+
+Track the journey from source to analysis.
+
+:::: {.card-grid .three-cards}
+
+::: {.slide-card}
+### Data collection
+
+Capture the source context.
+
+- **Who** — Contributor or data manager
+- **Where** — Animal experiment
+- **How** — Live Excel via Teams
+- **Storage** — Teams → Blob → UC Volumes
+:::
+
+::: {.slide-card}
+### Data transformation
+
+Record the rules and processing.
+
+- **Gate** — DUA, checklist, and change hash
+- **Validation** — Stoplight checks on core and promised sheets
+- **Transformation** — Cleaning, normalization, and unit conversion
+- **Quality control** — Types, ranges, and required fields
+:::
+
+::: {.slide-card}
+### Data delivery
+
+Deliver data ready to use.
+
+- **Tables** — Gold, analysis-ready data
+- **API** — FastAPI with API keys
+- **Dashboard** — Interactive data exploration
+- **Scripts** — R and Python exports
+:::
+
+::::
+
+**One traceable journey** · Live Excel → Bronze → Silver → Gold → Dashboard / API
+
+## Data exchange approaches
+
+Different ways to share and access data across multiple sources or organizations.
+
+::: {.visual .with-caption}
+![Three approaches to sharing data across organizations: direct exchange, centralized integration, and federated access.](images/data-exchange-approaches.png)
+:::
+
+[Noor et al., 2026](https://cornellprod.sharepoint.com/:w:/s/Bovi-Analytics/IQBo8qIBFBLwT6gSxHLULY2UAZviHVdxw3X8FXg36ksGWoI?e=QMyDv2)
+
+## GEMS data pipeline
+
+From multiple labs to a unified, standardized data platform for analysis.
+
+::: {.visual .with-intro}
+![The GEMS pipeline runs from Excel data entry and Teams or SharePoint collaboration through Azure Blob Storage ingestion, Databricks processing and quality checks, and curated outputs.](images/gems-pipeline.png)
+:::
+
+## Data we collect
+
+::: {.visual}
+![Study workbook structure showing study identifiers, workbook domains, data groups, and tables for animal information, performance, gas measurements, and feed characteristics.](images/study-workbook-structure.png)
+:::
+
+## Data we collect · Data entry workbook and DUA
+
+:::: {.card-grid .workbook-pair}
+
+::: {.visual}
+![Example data entry worksheet with instructions and fields for experiment records.](images/data-entry-workbook.png)
+:::
+
+::: {.visual}
+![Data use agreement table listing required data variables and contributor commitments.](images/contributor-commitments.png)
+:::
+
+::::
+
+## Data we collect · Data entry workbook
+
+::: {.visual}
+![Workbook checklist tab showing completion status across categories such as contributor information, animal characteristics, experimental design, and feed components.](images/workbook-checklist.png)
+:::
+
+## Data transformation · Medallion pipeline
+
+:::: {.card-grid .pipeline-pair}
+
+::: {.visual}
+![Medallion architecture showing raw Excel and operational tables feeding bronze ingestion, silver validation and quality control, and gold publishing.](images/medallion-pipeline.png)
+:::
+
+::: {.visual .supporting-logo}
+![Databricks](images/databricks.png)
+:::
+
+::::
+
+## Data validation · Operational rule book
+
+::: {.visual}
+![Operational rule book with source sheets, column names, data types, required fields, and validation rules.](images/operational-rulebook.png)
+:::
+
+## Data validation · Unit conversion
+
+::: {.visual}
+![Unit conversion table showing source fields, canonical and allowed units, and conversion formulas.](images/unit-conversion.png)
+:::
+
+## Data delivery · Data sharing and access
+
+::: {.visual}
+![Data delivery diagram showing how researchers access Gold data through the Streamlit dashboard, FastAPI, and R or Python exports.](images/data-sharing.png)
+:::
+
+## GEMS dashboard demonstration
+
+<div class="slide-video">
+  <video controls playsinline preload="metadata"
+         poster="images/dashboard-poster.png"
+         aria-label="Silent walkthrough of the GEMS dashboard">
+    <source src="images/gems-dashboard.mp4" type="video/mp4">
+    <a href="images/gems-dashboard.mp4">Open the GEMS dashboard video</a>
+  </video>
+</div>
+
+[Open the dashboard video](images/gems-dashboard.mp4)

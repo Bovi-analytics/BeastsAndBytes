@@ -1,5 +1,22 @@
 ---
-title: "project-agreement project 2 tbd"
+title: "project-agreement project 2"
 ---
 
+Your team will develop the project agreement together with Dr. Hostens. 
+Be specific about the problem you will address, what your team will deliver, who is responsible and what the scope of your project is. 
+
+The example below shows how a previous team documented its project agreement.
+**Final deliverable and assessment**
+The success of this project should be judged based on completion of the project goal and the quality of final presentation delivery
+
+*Project Completion:* This project will be considered complete when the goal has been achieved. That is, a model is built and trained to identify cows that calved during a one-day period from three calving pens and can recognize at least one of these cows entering the milking parlor from Pen 51, using computer vision alone.
+
+*Presentation:* In the last week of class, we will give a 20-minute presentation to the course instructor, lab, and invited ARD members, followed by a Q&A. This presentation will be assessed by the following criteria:
+
+*Statement of the project background, significance, and goal*
+- An outline of group division and strategy
+- A brief overview from each group of procedural steps taken to achieve their team goal
+- Discussion of model performance and limitations
+- Future applications IMPORTANTLY: each project member should have sufficient theoretical understanding of the project, including portions their team was not assigned to. Every member should participate (speak) during the presentation and question answering.
+- A peer assessment may also be included in the final grade.
 
