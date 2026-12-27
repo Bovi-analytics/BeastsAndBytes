@@ -46,6 +46,8 @@ Working in teams, students will collaborate with farmers and stakeholders to ide
 
 6.  Presentation and Report: Present the methodology, findings, limitations, and proposed solution and submit the required project documentation.
 
+This course follows the E3 (experiential, engaged, entrepreneurial) idea. In the final project you work with a real farm and its data, you meet the farmer and stakeholders, and you build something they can use. At the end of the course you write a short reflection on what you did, what you learned, and how it connects to your own goals at Cornell (see the grading section).
+
 ## Course Website
 
 All lecture notes, assignment instructions, project information, the up-to-date schedule, and other course materials will be available on the course [website](https://bovi-analytics.github.io/BeastsAndBytes).
