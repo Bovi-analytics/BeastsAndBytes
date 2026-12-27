@@ -28,6 +28,10 @@ The course also emphasizes the responsible and critical use of artificial intell
 
 This course accounts for 3 credits.
 
+## Distribution requirements
+
+ANSC 4040 carries the CALS Data Literacy: General (DLG-AG) distribution tag. For Fall 2027 we have proposed changing this to Data Literacy: Statistics (DLS-AG), pending CALS Curriculum Committee approval. The course is also proposed for the Experiential, Engaged, Entrepreneurial (E3) Learning Milestone (EEE-AG), because students apply what they learn to a real agricultural problem together with farmers and stakeholders, and reflect on that experience.
+
 ## Prerequisites
 
 A statistical course such as one of the following is not required but strongly advised:
