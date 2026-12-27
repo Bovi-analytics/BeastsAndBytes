@@ -27,3 +27,10 @@ By the end of this course, students will be able to:
 7.  **Collaborate effectively in teams** to solve real-world agricultural problems.
 
 8.  **Use AI responsibly and efficiently**, recognizing its capabilities, limitations, and implications
+
+9. **Connect what you learn in class** to the practice of data science on a real farm.
+
+10. **Explain how this course fits your own learning goals** at Cornell, in your major or course of study.
+
+11. **Explain how you worked with, and contributed to**, the farmers and stakeholders you partnered with, and why that matters beyond the course.
+
